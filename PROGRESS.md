@@ -1,9 +1,43 @@
 # Development progress
 
-- GitHub write access verified by successful commits.
-- Dashboard, backend client, provider interface, integration registry and readiness checks committed.
-- 25 candidates registered; none enabled or runtime verified.
-- Node test command configured; execution not yet verified.
-- Supabase last observed: one queued job.
-- Pending: authenticated dashboard wiring, private storage, authorized compute worker, provider adapters, license/security reviews, installation tests and separate preview deployment.
-- No paid resources authorized. Existing production preserved.
+Updated: 2026-11-29
+
+## Verified project state
+- Latest GitHub main commit inspected: 284eff6f1bd47c97f94f2c4b44b7d196158d7140 ("Document runtime prerequisites and production gates").
+- Repository contains 23 tracked source, test, script, configuration, and documentation files; 25 integration candidates are registered and all remain disabled.
+- The selected workspace had no checkout. Direct clone of the private repository failed because Git credentials are unavailable. Tracked files were fetched through the authorized GitHub connection and tested from a temporary local copy.
+- Node.js v24.22.3, FFmpeg, and FFprobe are available in the local execution environment.
+
+## Completed and evidenced
+- Executed `node scripts/verify-local.mjs` against the current main files: PASS, 8 tests passed, 0 failed.
+- Render smoke: PASS; H.264 MP4, 360x640, 3 seconds, 4,160 bytes.
+- Audio smoke: PASS; generated synthetic 440 Hz tone MP3, 44.1 kHz, 5.041633 seconds, 40,559 bytes. This is a technical tone test, not original AI music.
+- Composition smoke: PASS; H.264/AAC MP4, 360x640, 5 seconds, 60,650 bytes. This is synthetic color and tone test media.
+- Local preview script: PASS; 360x640 H.264 MP4, 5 seconds. Temporary file path: /tmp/studio-preview-qLfCee/preview.mp4; not persisted to private storage.
+- Supabase project ocecwedcflmoifikgjdi is ACTIVE_HEALTHY in ap-south-1.
+- Supabase has five observed public tables: studio_projects, studio_jobs, studio_assets, studio_expenses, studio_logs. RLS is enabled on each. Current jobs query: one queued job.
+- Supabase health advisor: no findings. Security advisor: warning that leaked-password protection is disabled. No auth setting changed. Performance advisor: four unused indexes (informational).
+
+## Not completed / blockers
+- No third-party creative repository or AI model has been installed, executed, or enabled. The 25 integrations remain disabled pending license, security, dependency, hardware, free-allowance, and runtime validation.
+- No AI-generated image, model-generated music, narration, subtitled video, or actual AI video was produced. Smoke media uses FFmpeg synthetic sources only.
+- No production queue job was run. Worker requires trusted server-only credentials, secure job-claim RPC, reviewed adapters, private storage upload and validation, recovery/timeouts, and confirmed free compute; these are not configured/verified in the current runtime.
+- Authentication, cross-user access control, signed download URLs, storage quota, and job submission are not end-to-end tested. Schema inspection alone is not proof of policy behavior.
+- No authorized Colab, Kaggle, Hugging Face, Google Cloud, Azure, Groq, OpenRouter, Google AI Studio, Vercel, or Render session/quota was available to verify here. Cloudflare identity was connected, but no account resources or allowances were inspected.
+- No separate preview deployment was created; production site was not changed.
+- GitHub Actions and repository CI status were not verified.
+- Private repository contents could not be cloned locally, so no git commit was created during this turn.
+
+## Next executable tasks
+1. Obtain an authorized local checkout or repository write workflow that supports full test execution and safe commits.
+2. Inspect existing database policies and the studio_claim_job function; perform authenticated owner-bound workflow tests using test accounts without modifying existing user data.
+3. Verify/configure a private studio-outputs bucket and owner-scoped policies, file and size validation, signed downloads, and quota reporting.
+4. Add or configure a trusted, free-only worker runtime; enforce claim deduplication, timeouts, retry caps, recovery and output persistence before completion.
+5. Review candidate licenses, supply-chain risk, dependencies and hardware needs; install only tools that pass review and actual runtime tests.
+6. Create output acceptance tests for generated image, original model audio, narration, subtitles, web/game prototypes, and verified compositions.
+7. Run an isolated preview deployment and acceptance checks before any production deployment.
+
+## Cost and safety
+- Additional budget remains ₹0. No paid plans, credits, billing changes, live trading, or production deployments were performed.
+- AWS and Oracle Cloud were not used.
+- Existing production resources and files were not deleted or changed.
