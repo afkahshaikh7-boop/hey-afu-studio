@@ -12,12 +12,14 @@ Updated: 2026-11-29 (Asia/Muscat)
 - Function supports safe planning and authenticated queue submission using existing `studio_jobs`.
 - Financial requests are routed to offline research only; live trading is blocked.
 - Hard policy flags block paid providers, AWS and Oracle Cloud.
+- Draft pull request opened for review: https://github.com/afkahshaikh7-boop/hey-afu-studio/pull/1
 
 ## Working integrations
 - GitHub source control: verified.
 - Supabase authenticated backend: deployed function verified.
 - Existing queue schema: available.
 - Provider-neutral routing: implemented in Edge Function.
+- Browser backend now exposes `planAssistant()` and `queueAssistant()`.
 
 ## Not completed
 - No AI provider key or zero-cost allowance is verified.
@@ -35,8 +37,8 @@ Updated: 2026-11-29 (Asia/Muscat)
 - Mobile UI test: pending development deployment.
 
 ## Required next steps
-1. Add the assistant UI and backend call on this branch.
+1. Add the assistant UI and authenticated browser integration on this branch.
 2. Add authenticated integration tests.
 3. Connect an eligible, verified free worker.
 4. Test a small non-sensitive output, then the queued video.
-5. Open a pull request for review; do not merge to `main` automatically.
+5. Review and merge the pull request only after the development deployment passes testing.
