@@ -8,13 +8,20 @@
     "live_trading": false,
     "financial_mode": "offline_simulation_only"
   },
+  "runtime": {
+    "status": "unavailable",
+    "verified_at": "2026-11-29",
+    "result": "No usable execution environment was available; no installation is claimed.",
+    "installation_allowed": true,
+    "installation_performed": false
+  },
   "tools": {
-    "ffmpeg": {"kind":"media","capabilities":["media.render","media.validate"],"command":"ffmpeg","status":"runtime_check_pending"},
-    "manim": {"kind":"animation","capabilities":["media.queue","animation.render"],"command":"manim","status":"runtime_check_pending"},
-    "remotion": {"kind":"animation","capabilities":["media.queue","animation.render"],"command":"npx remotion","status":"runtime_check_pending"},
-    "motion-canvas": {"kind":"animation","capabilities":["media.queue","animation.render"],"command":"npm exec motion-canvas","status":"runtime_check_pending"},
-    "blender": {"kind":"3d","capabilities":["media.queue","animation.render"],"command":"blender","status":"runtime_check_pending"},
-    "comfyui": {"kind":"image","capabilities":["image.queue","media.queue"],"endpoint":null,"status":"worker_pending"}
+    "ffmpeg": {"kind":"media","capabilities":["media.render","media.validate"],"command":"ffmpeg","status":"blocked_runtime_unavailable","installation":"not_tested"},
+    "manim": {"kind":"animation","capabilities":["media.queue","animation.render"],"command":"manim","status":"blocked_runtime_unavailable","installation":"not_tested"},
+    "remotion": {"kind":"animation","capabilities":["media.queue","animation.render"],"command":"npx remotion","status":"blocked_runtime_unavailable","installation":"not_tested"},
+    "motion-canvas": {"kind":"animation","capabilities":["media.queue","animation.render"],"command":"npm exec motion-canvas","status":"blocked_runtime_unavailable","installation":"not_tested"},
+    "blender": {"kind":"3d","capabilities":["media.queue","animation.render"],"command":"blender","status":"blocked_runtime_unavailable","installation":"not_tested"},
+    "comfyui": {"kind":"image","capabilities":["image.queue","media.queue"],"endpoint":null,"status":"blocked_worker_unavailable","installation":"not_tested"}
   },
   "repositories": {
     "creative": [
