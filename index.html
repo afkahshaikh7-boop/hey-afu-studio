@@ -1,2 +1,41 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HEY AFU STUDIO — Development</title><style>body{font:16px system-ui;background:#101522;color:#eef2ff;margin:auto;max-width:900px;padding:24px}section{background:#1c2537;padding:20px;border-radius:16px;margin:16px 0}textarea,select,button{box-sizing:border-box;width:100%;padding:12px;margin:8px 0;font:inherit;border-radius:8px}button{background:#b9caff;color:#101522;border:0}pre{white-space:pre-wrap}small{color:#b8c5da}</style><h1>HEY AFU STUDIO</h1><small>Development preview • Local planner • No AI provider connected</small><section><h2>Production assistant</h2><label for="kind">Module</label><select id="kind"><option>Video</option><option>Music</option><option>Animation</option><option>Image</option><option>Website</option><option>Game</option><option>Educational research</option></select><label for="prompt">Your instructions</label><textarea id="prompt" rows="5" maxlength="4000"></textarea><button id="plan">Prepare local workflow</button><pre id="result" aria-live="polite"></pre></section><section><h2>Infrastructure</h2><p>GitHub: development source</p><p>Supabase: backend integration pending</p><p>Compute worker: not connected</p><p>Budget policy: no paid requests</p></section><script>const steps={Video:['Script','Storyboard','Render','Validate MP4'],Music:['Composition brief','Generate original audio','Master','Validate audio'],Animation:['Storyboard','Scene design','Render','Validate'],Image:['Art brief','Generate','Review'],Website:['Requirements','Implement','Test'],Game:['Design','Prototype','Test'],'Educational research':['Define question','Use historical public data','Evaluate offline simulation']};document.getElementById('plan').onclick=()=>{const kind=document.getElementById('kind').value;const prompt=document.getElementById('prompt').value.trim();document.getElementById('result').textContent=prompt?JSON.stringify({module:kind,instructions:prompt,steps:steps[kind],status:'local draft only',execution:'not connected'},null,2):'Enter instructions first.'};</script></html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HEY AFU STUDIO — Development</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#0f1728;color:#eef3ff;font:16px system-ui,sans-serif}main{max-width:760px;margin:auto;padding:18px}section{background:#19243a;border:1px solid #33415e;border-radius:16px;padding:18px;margin:14px 0}h1{margin:0 0 4px}h2{margin-top:0}small{color:#b9c6de}label{display:block;margin:10px 0 4px}input,textarea,select,button{width:100%;padding:12px;border-radius:9px;border:1px solid #52627f;font:inherit}input,textarea,select{background:#0d1525;color:#fff}button{background:#b9d6ff;color:#0c1424;border:0;font-weight:700;margin-top:10px;cursor:pointer}button.secondary{background:#324665;color:#fff}pre{white-space:pre-wrap;overflow:auto;background:#0b1220;padding:12px;border-radius:9px;min-height:44px}.row{display:flex;gap:8px}.row>*{flex:1}@media(max-width:560px){.row{display:block}}
+</style>
+</head>
+<body><main>
+<h1>HEY AFU STUDIO</h1><small>Development preview · authenticated orchestration · free-only policy</small>
+<p id="status" role="status">Sign in to use the assistant.</p>
+<section id="auth">
+<h2>Secure sign in</h2>
+<label>Email</label><input id="email" type="email" autocomplete="email">
+<label>Password</label><input id="password" type="password" autocomplete="current-password">
+<button id="signIn">Sign in</button>
+</section>
+<div id="app" hidden>
+<div class="row"><button id="refresh" class="secondary">Refresh jobs</button><button id="signOut" class="secondary">Sign out</button></div>
+<section><h2>Master assistant</h2>
+<label>Instruction</label><textarea id="instruction" maxlength="4000" rows="5" placeholder="Create a 60-second Hindi anime video plan with subtitles and background music"></textarea>
+<button id="plan">Plan workflow</button><button id="queue">Queue authenticated job</button>
+<pre id="result">No request yet.</pre></section>
+<section><h2>Production jobs</h2><pre id="jobs">No jobs loaded.</pre></section>
+<section><h2>Safety status</h2><small>Free-only routing · live trading disabled · AWS disabled · Oracle Cloud disabled · provider keys server-side</small></section>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4"></script>
+<script>
+const db=supabase.createClient('https://ocecwedcflmoifikgjdi.supabase.co','sb_publishable_nrjpNlai5J43mzTm_82KuQ_f-XCm7jH');
+const $=id=>document.getElementById(id); const setStatus=t=>$('status').textContent=t;
+async function invoke(body){const r=await db.functions.invoke('assistant-orchestrator',{body});if(r.error)throw r.error;return r.data}
+async function refresh(){const s=await db.auth.getSession();const logged=!!s.data.session;$('auth').hidden=logged;$('app').hidden=!logged;if(!logged)return;const q=await db.from('studio_jobs').select('id,project_id,kind,status,attempts,created_at').order('created_at',{ascending:false}).limit(20);if(q.error)throw q.error;$('jobs').textContent=JSON.stringify(q.data,null,2)}
+async function run(fn){try{const out=await fn();$('result').textContent=JSON.stringify(out,null,2);setStatus('Verified response received.')}catch(e){$('result').textContent=String(e.message||e);setStatus('Request failed; see details.')} }
+$('signIn').onclick=()=>run(async()=>{const r=await db.auth.signInWithPassword({email:$('email').value,password:$('password').value});if(r.error)throw r.error;$('password').value='';await refresh();return {ok:true,authenticated:true}});
+$('signOut').onclick=()=>run(async()=>{const r=await db.auth.signOut();if(r.error)throw r.error;await refresh();return {ok:true,signed_out:true}});
+$('refresh').onclick=()=>run(async()=>{await refresh();return {ok:true}});
+$('plan').onclick=()=>run(()=>invoke({action:'plan',instruction:$('instruction').value}));
+$('queue').onclick=()=>run(async()=>{const p=await db.from('studio_projects').select('id').limit(1).single();if(p.error)throw new Error('Create/select a project first: '+p.error.message);return invoke({action:'queue',project_id:p.data.id,instruction:$('instruction').value,payload:{source:'development-ui'}})});
+db.auth.onAuthStateChange(()=>refresh().catch(e=>setStatus(e.message)));refresh().catch(e=>setStatus(e.message));
+</script></body></html>
