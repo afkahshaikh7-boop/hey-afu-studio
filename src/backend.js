@@ -1,0 +1,20 @@
+// Browser module. Only a publishable key may be supplied here.
+export function createBackend(client) {
+  async function checked(request) {
+    const {data,error}=await request;
+    if(error) throw new Error(error.message);
+    return data;
+  }
+  return {
+    signIn(email,password){return checked(client.auth.signInWithPassword({email,password}));},
+    signOut(){return checked(client.auth.signOut());},
+    session(){return checked(client.auth.getSession());},
+    projects(){return checked(client.from('studio_projects').select('id,name,category,created_at').order('created_at',{ascending:false}));},
+    createProject(name,category){return checked(client.from('studio_projects').insert({name,category}).select('id,name,category').single());},
+    jobs(){return checked(client.from('studio_jobs').select('id,project_id,kind,status,attempts,created_at').order('created_at',{ascending:false}));},
+    enqueue(project_id,kind,instructions){
+      if(typeof instructions!=='string'||!instructions.trim()||instructions.length>4000) throw new Error('Invalid instructions');
+      return checked(client.from('studio_jobs').insert({project_id,kind,payload:{instructions}}).select('id,status').single());
+    }
+  };
+}
