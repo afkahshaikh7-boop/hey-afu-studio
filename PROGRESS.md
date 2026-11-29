@@ -3,44 +3,34 @@
 Updated: 2026-11-29
 
 ## Verified project state
-- Latest GitHub main commit inspected: 284eff6f1bd47c97f94f2c4b44b7d196158d7140 ("Document runtime prerequisites and production gates").
-- Repository contains 23 tracked source, test, script, configuration, and documentation files; 25 integration candidates are registered and all remain disabled.
-- The selected workspace had no checkout. Direct clone of the private repository failed because Git credentials are unavailable. Tracked files were fetched through the authorized GitHub connection and tested from a temporary local copy.
-- Node.js v24.22.3, FFmpeg, and FFprobe are available in the local execution environment.
+- Latest GitHub main commit inspected before this update: 7885d0c010837ccf95195e3febd6a305dd0fd642 ("Add isolated educational market research dashboard").
+- The repository has 25 registered candidates (14 creative, 11 educational financial research); all are disabled with review required.
+- No local project checkout was present. The private repository could not be cloned in this workspace, so this session's installations were isolated in /tmp and were not added to the studio or worker.
+- Runtime: Node.js v24.22.3, npm 11.19.0, Python 3.12.14; 9 virtual CPUs (AMD EPYC 7763); 9.7 GiB RAM total / 7.7 GiB available. No NVIDIA device, nvidia-smi, CUDA toolkit or TPU device was detected.
+- Existing system tools: Blender 4.3.2, FFmpeg 7.1.5 and FFprobe 7.1.5.
 
 ## Completed and evidenced
-- Executed `node scripts/verify-local.mjs` against the current main files: PASS, 8 tests passed, 0 failed.
-- Render smoke: PASS; H.264 MP4, 360x640, 3 seconds, 4,160 bytes.
-- Audio smoke: PASS; generated synthetic 440 Hz tone MP3, 44.1 kHz, 5.041633 seconds, 40,559 bytes. This is a technical tone test, not original AI music.
-- Composition smoke: PASS; H.264/AAC MP4, 360x640, 5 seconds, 60,650 bytes. This is synthetic color and tone test media.
-- Local preview script: PASS; 360x640 H.264 MP4, 5 seconds. Temporary file path: /tmp/studio-preview-qLfCee/preview.mp4; not persisted to private storage.
-- Supabase project ocecwedcflmoifikgjdi is ACTIVE_HEALTHY in ap-south-1.
-- Supabase has five observed public tables: studio_projects, studio_jobs, studio_assets, studio_expenses, studio_logs. RLS is enabled on each. Read-only queue summary found one queued row whose kind is free text; no job was claimed or changed.
-- Storage bucket `studio-outputs` exists and is private (50 MiB/object); allowed MIME types include MP4/WebM, MPEG/WAV, PNG/JPEG, JSON and plain text. Owner-scoped SELECT/INSERT/UPDATE/DELETE policies are present. Bucket currently has zero objects. No real upload, signed URL or quota-monitoring workflow was exercised.
-- `studio_claim_job()` uses an atomic UPDATE over a `FOR UPDATE SKIP LOCKED` candidate, increments attempts and limits claims to attempts below 3. It is SECURITY INVOKER with EXECUTE granted to `service_role` only. No production claim was made; recovery for stale running jobs and worker timeout/resource handling are not verified.
-- Active Supabase Edge Function `assistant-orchestrator` v4 requires JWT and provides status/plan/queue/cancel/retry/signed-download actions. It states providers and worker are unconfigured; its CORS allowlist names only the production Pages origin, signed URLs expire after 600 seconds, and its queue action writes kind `assistant_orchestration` with `instruction` in the payload. The checked-in worker accepts only video/music/animation/image and expects `payload.instructions`; those contracts do not match. The function is not wired into the preview dashboard, and no live function action was invoked.
-- Supabase health advisor: no findings. Security advisor: warning that leaked-password protection is disabled. No auth setting changed. Performance advisor: four unused indexes (informational).
+- Prior full local verification (temporary fetched copy of main): `node scripts/verify-local.mjs` PASS, 8 tests passed, 0 failed.
+- Prior renderer smoke: H.264 MP4, 360x640, 3 seconds, 4,160 bytes. Prior audio smoke: synthetic 440 Hz MP3, 44.1 kHz, 5.041633 seconds, 40,559 bytes. Prior composition smoke: synthetic H.264/AAC MP4, 360x640, 5 seconds, 60,650 bytes. These are synthetic technical fixtures, not AI-generated media.
+- Blender 4.3.2 was already present. Actual CPU Workbench render of a test cube passed: PNG, 256x256 RGBA, 50,896 bytes, saved at /tmp/hey-afu-install-tests/blender-cube.png. The first Eevee attempt produced EGL_BAD_MATCH and stalled; it was stopped. GPU/Eevee capability is not verified.
+- dotLottie Web 0.83.2 (MIT) installed in an isolated temporary npm project with lifecycle scripts disabled. Node module import exposed DotLottie and DotLottieWorker. npm production dependency audit reported 0 vulnerabilities. Browser animation rendering could not be tested because the Chromium launcher target was missing. It is not enabled or connected to the worker.
+- Motion Canvas core and 2d packages 3.17.2 (MIT) installed in an isolated temporary npm project with lifecycle scripts disabled. Direct Node import failed with ERR_UNSUPPORTED_DIR_IMPORT at @motion-canvas/core/lib/meta; packages expect their bundler/runtime. npm production dependency audit reported 0 vulnerabilities across 31 packages; npm warned that mathjax-full@3.2.2 is deprecated. No animation render was verified; not enabled or connected to the worker.
+- Manim Community 0.22.1 (MIT) install was attempted in an isolated virtual environment. It failed because this runtime has no binary wheel for manimpango and lacks Cairo/Pango development libraries; package installation/build was not completed. No source build or OS package changes were attempted.
+- License-file screen covered all 25 registered projects. Observed creative licenses: Blender GPL, Remotion custom two-tier free-use terms, Motion Canvas MIT, Manim MIT, ManimGX MIT, Huashu Art Motion MIT, Claude Drawing Skill MIT, Bang Motion MIT, Natron GPL-2.0, ComfyUI GPL-3.0, FreeVideo Apache-2.0, AutoClip MIT, dotLottie MIT, Claude Remotion Skill MIT. Observed financial project licenses: TradingAgents Apache-2.0, Trading-R1 Apache-2.0, OpenBB Apache-2.0 (repository moved to openbq-org/OpenBB), tradingagents-report Apache-2.0, allpath MIT, quant-agent MIT, Hummingbot Apache-2.0, Freqtrade GPL-3.0, FinRL MIT, Alpaca agentic MIT, Alpaca MCP server MIT. License files were screened, but this is not a complete legal review or proof of an owner-purchased commercial license. Remotion eligibility remains unresolved; no one has accepted terms.
+- Financial repositories remain disabled and were not installed or run. No live trading, exchange connections or transactions occurred.
 
 ## Not completed / blockers
-- No third-party creative repository or AI model has been installed, executed, or enabled. Initial GitHub repository metadata review: of the 14 creative candidates, 12 report SPDX licenses (MIT, Apache-2.0 or GPL-2.0/GPL-3.0); Blender and Remotion report NOASSERTION. All listed repos report active, but this was not a dependency/security review. No candidate is approved for installation; license texts, dependencies, supply-chain risk, model terms, hardware, free allowance and runtime remain to be verified.
-- No AI-generated image, model-generated music, narration, subtitled video, or actual AI video was produced. Smoke media uses FFmpeg synthetic sources only.
-- No production queue job was run. Worker requires trusted server-only credentials, secure job-claim RPC, reviewed adapters, private storage upload and validation, recovery/timeouts, and confirmed free compute; these are not configured/verified in the current runtime.
-- Authentication, cross-user access control, signed download URLs, storage quota, and job submission are not end-to-end tested. Schema inspection alone is not proof of policy behavior. A static contract mismatch exists: the Edge Function queues kind `assistant_orchestration` and `payload.instruction`, while `src/worker.js` only accepts video/music/animation/image and reads `payload.instructions`; worker cannot process that Edge Function job shape as written.
-- No authorized Colab, Kaggle, Hugging Face, Google Cloud, Azure, Groq, OpenRouter, Google AI Studio, Vercel, or Render session/quota was available to verify here. Cloudflare has one connected standard account and two Pages projects (production `hey-afu-studio`, separate `hey-afu-studio-dev`); the account has zero standalone Worker scripts. Provider quotas and billing entitlements were not verified.
-- Separate Cloudflare Pages preview project `hey-afu-studio-dev` verified: deployment 13b6111e succeeded for commit b2140f20a591dd6dc70f93f5d16121fe4b311db8 and included 23 files. Preview URL: https://13b6111e.hey-afu-studio-dev.pages.dev. Browser check confirmed the planner page renders and labels providers/backend/worker as not connected. This verifies publication and page load only; application-level authentication, database, storage, worker and download behavior remain untested. Mobile layout was not verified at a narrow viewport. Existing production site was not changed.
-- GitHub commit status check for b2140f2 returned no status checks; associated GitHub Actions workflow runs returned none.
-- Private repository contents could not be cloned locally, so no git commit was created during this turn.
+- No third-party repository has been fully integrated into the studio worker. There was no local checkout, no deployed worker runtime, and no browser executable for browser-based rendering. No placeholder adapters were added and no registry entry was enabled.
+- No GPU/TPU was detected. ComfyUI, FreeVideo, Wan, SDXL, FLUX and large music/video models were not installed or run; this CPU/RAM environment cannot establish accelerator compatibility or generate representative model outputs.
+- No dependencies or security review was completed for every project. The license-file pass does not replace reviewing each repository's manifests, transitive packages, code execution behavior, model terms, or hardware needs.
+- No authorized Colab, Kaggle, Hugging Face, Google Cloud, Azure, Groq, OpenRouter, Google AI Studio, Vercel or Render session/quota was available here to verify; no free GPU/TPU environment was connected.
+- Authentication, cross-user access control, job submission/claiming, private output upload/download and quota monitoring remain unverified end to end.
+- Existing production resources and user files were not changed. No paid credits, billing changes, AWS or Oracle Cloud were used.
 
 ## Next executable tasks
-1. Obtain an authorized local checkout or repository write workflow that supports full test execution and safe commits.
-2. Align Edge Function, dashboard and worker job-kind/payload contracts, plus preview CORS configuration; verify in a local/test environment before any production function replacement.
-3. Add a trusted, free-only worker runtime with timeouts, resource limits, stale-job recovery, output validation and private persistence before completion.
-4. End-to-end test authentication and owner-only database/storage access using dedicated test accounts; test file limits, 600-second signed downloads and quota monitoring without touching existing user data.
-5. Complete license-text, dependency, security, hardware and quota reviews for creative candidates; install only selected tools after review and run actual adapter tests.
-6. Review the 11 financial repositories in detail while keeping them isolated for offline educational simulation only.
-7. Produce AI model outputs and website/game prototypes, then validate them and test a separate preview deployment end-to-end before considering production changes.
-
-## Cost and safety
-- Additional budget remains ₹0. No paid plans, credits, billing changes, live trading, or production deployments were performed.
-- AWS and Oracle Cloud were not used.
-- Existing production resources and files were not deleted or changed.
+1. Obtain an authorized local checkout or repository write workflow with access to the private repo, then run the current main verification suite and make source changes there.
+2. Use an eligible, authorized free GPU/TPU session only after its runtime and usage rules are confirmed; then test ComfyUI or other model-heavy tools one at a time with actual outputs.
+3. For dotLottie and Motion Canvas, run their intended browser/bundler runtime, verify a rendered animation, then only integrate after the worker's output contract is confirmed.
+4. Resolve Manim's Cairo/Pango dependency availability in an authorized environment and rerun its install/render test.
+5. Complete per-project dependency, security, license, model-term, hardware and free-quota reviews before enabling any of the 25 candidates.
+6. Align the Supabase assistant queue, dashboard and worker job payload contracts; add secure worker execution, output validation/persistence and end-to-end access-control tests in a separate preview.
