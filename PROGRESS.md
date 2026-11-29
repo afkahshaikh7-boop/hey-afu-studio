@@ -15,9 +15,10 @@ Updated: 2026-11-29
 - Composition smoke: PASS; H.264/AAC MP4, 360x640, 5 seconds, 60,650 bytes. This is synthetic color and tone test media.
 - Local preview script: PASS; 360x640 H.264 MP4, 5 seconds. Temporary file path: /tmp/studio-preview-qLfCee/preview.mp4; not persisted to private storage.
 - Supabase project ocecwedcflmoifikgjdi is ACTIVE_HEALTHY in ap-south-1.
-- Supabase has five observed public tables: studio_projects, studio_jobs, studio_assets, studio_expenses, studio_logs. RLS is enabled on each. Current jobs query: one queued job.
-- Storage bucket `studio-outputs` exists and is private (50 MiB/object); allowed MIME types include MP4/WebM, MPEG/WAV, PNG/JPEG, JSON and plain text. Owner-scoped SELECT/INSERT/UPDATE/DELETE policies are present. No real upload, signed URL or quota-monitoring workflow was exercised.
+- Supabase has five observed public tables: studio_projects, studio_jobs, studio_assets, studio_expenses, studio_logs. RLS is enabled on each. Read-only queue summary found one queued row whose kind is free text; no job was claimed or changed.
+- Storage bucket `studio-outputs` exists and is private (50 MiB/object); allowed MIME types include MP4/WebM, MPEG/WAV, PNG/JPEG, JSON and plain text. Owner-scoped SELECT/INSERT/UPDATE/DELETE policies are present. Bucket currently has zero objects. No real upload, signed URL or quota-monitoring workflow was exercised.
 - `studio_claim_job()` uses an atomic UPDATE over a `FOR UPDATE SKIP LOCKED` candidate, increments attempts and limits claims to attempts below 3. It is SECURITY INVOKER with EXECUTE granted to `service_role` only. No production claim was made; recovery for stale running jobs and worker timeout/resource handling are not verified.
+- Active Supabase Edge Function `assistant-orchestrator` v4 requires JWT and provides status/plan/queue/cancel/retry/signed-download actions. It states providers and worker are unconfigured; its CORS allowlist names only the production Pages origin, signed URLs expire after 600 seconds, and its queue action writes kind `assistant_orchestration` with `instruction` in the payload. The checked-in worker accepts only video/music/animation/image and expects `payload.instructions`; those contracts do not match. The function is not wired into the preview dashboard, and no live function action was invoked.
 - Supabase health advisor: no findings. Security advisor: warning that leaked-password protection is disabled. No auth setting changed. Performance advisor: four unused indexes (informational).
 
 ## Not completed / blockers
