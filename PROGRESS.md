@@ -39,7 +39,7 @@ Updated: 2026-11-29 (Asia/Muscat)
 - No AI provider key or zero-cost allowance is verified.
 - No GPU/CPU processing worker is connected.
 - No real video, image, music or voice generation has been executed.
-- No private storage bucket or signed media download is configured.
+- Private Supabase Storage bucket `studio-outputs` is configured with a 50 MB limit, allowlisted media/document MIME types, and owner-folder RLS policies. Signed media download is not yet wired.
 - Production deployment remains unchanged.
 - No live brokerage access is configured.
 
