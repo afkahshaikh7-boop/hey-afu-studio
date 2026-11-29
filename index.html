@@ -20,22 +20,26 @@
 <div class="row"><button id="refresh" class="secondary">Refresh jobs</button><button id="signOut" class="secondary">Sign out</button></div>
 <section><h2>Master assistant</h2>
 <label>Instruction</label><textarea id="instruction" maxlength="4000" rows="5" placeholder="Create a 60-second Hindi anime video plan with subtitles and background music"></textarea>
-<button id="plan">Plan workflow</button><button id="queue">Queue authenticated job</button>
+<div class="row"><button id="plan">Plan workflow</button><button id="providerStatus" class="secondary">Check providers</button></div>
+<button id="queue">Queue authenticated job</button>
 <pre id="result">No request yet.</pre></section>
 <section><h2>Production jobs</h2><pre id="jobs">No jobs loaded.</pre><label>Job ID for control</label><input id="jobId" placeholder="Paste a job ID"><div class="row"><button id="cancelJob" class="secondary">Cancel job</button><button id="retryJob" class="secondary">Retry failed job</button></div></section>
+<section><h2>Readiness</h2><pre id="readiness">Provider and worker status is available after secure sign-in.</pre></section>
 <section><h2>Safety status</h2><small>Free-only routing · live trading disabled · AWS disabled · Oracle Cloud disabled · provider keys server-side</small></section>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4"></script>
 <script>
-const db=supabase.createClient('https://ocecwedcflmoifikgjdi.supabase.co','sb_publishable_nrjpNlai5J43mzTm_82KuQ_f-XCm7jH');
-const $=id=>document.getElementById(id); const setStatus=t=>$('status').textContent=t;
+const db=supabase.createClient('https://ocecwedcflmoifikgjdi.supabase.co','sb_publishable_nrjpNlai5J43mzTm_82KuQ_f-XCm7jH');const $=id=>document.getElementById(id);const setStatus=t=>$('status').textContent=t;
 async function invoke(body){const r=await db.functions.invoke('assistant-orchestrator',{body});if(r.error)throw r.error;return r.data}
 async function refresh(){const s=await db.auth.getSession();const logged=!!s.data.session;$('auth').hidden=logged;$('app').hidden=!logged;if(!logged)return;const q=await db.from('studio_jobs').select('id,project_id,kind,status,attempts,created_at').order('created_at',{ascending:false}).limit(20);if(q.error)throw q.error;$('jobs').textContent=JSON.stringify(q.data,null,2)}
-async function run(fn){try{const out=await fn();$('result').textContent=JSON.stringify(out,null,2);setStatus('Verified response received.')}catch(e){$('result').textContent=String(e.message||e);setStatus('Request failed; see details.')} }
-$('signIn').onclick=()=>run(async()=>{const r=await db.auth.signInWithPassword({email:$('email').value,password:$('password').value});if(r.error)throw r.error;$('password').value='';await refresh();return {ok:true,authenticated:true}});
-$('signOut').onclick=()=>run(async()=>{const r=await db.auth.signOut();if(r.error)throw r.error;await refresh();return {ok:true,signed_out:true}});
-$('refresh').onclick=()=>run(async()=>{await refresh();return {ok:true}}); $('cancelJob').onclick=()=>run(()=>invoke({action:'cancel',job_id:$('jobId').value.trim()})); $('retryJob').onclick=()=>run(()=>invoke({action:'retry',job_id:$('jobId').value.trim()}));
-$('plan').onclick=()=>run(()=>invoke({action:'plan',instruction:$('instruction').value}));
-$('queue').onclick=()=>run(async()=>{const p=await db.from('studio_projects').select('id').limit(1).single();if(p.error)throw new Error('Create/select a project first: '+p.error.message);return invoke({action:'queue',project_id:p.data.id,instruction:$('instruction').value,payload:{source:'development-ui'}})});
+async function run(fn){try{const out=await fn();$('result').textContent=JSON.stringify(out,null,2);setStatus('Verified response received.');return out}catch(e){$('result').textContent=String(e.message||e);setStatus('Request failed; see details.');throw e}}
+$('signIn').onclick=()=>run(async()=>{const r=await db.auth.signInWithPassword({email:$('email').value,password:$('password').value});if(r.error)throw r.error;$('password').value='';await refresh();return{ok:true,authenticated:true}}).catch(()=>{});
+$('signOut').onclick=()=>run(async()=>{const r=await db.auth.signOut();if(r.error)throw r.error;await refresh();return{ok:true,signed_out:true}}).catch(()=>{});
+$('refresh').onclick=()=>run(async()=>{await refresh();return{ok:true}}).catch(()=>{});
+$('cancelJob').onclick=()=>run(()=>invoke({action:'cancel',job_id:$('jobId').value.trim()})).catch(()=>{});
+$('retryJob').onclick=()=>run(()=>invoke({action:'retry',job_id:$('jobId').value.trim()})).catch(()=>{});
+$('plan').onclick=()=>run(()=>invoke({action:'plan',instruction:$('instruction').value})).catch(()=>{});
+$('providerStatus').onclick=()=>run(async()=>{const out=await invoke({action:'status'});$('readiness').textContent=JSON.stringify(out,null,2);return out}).catch(()=>{});
+$('queue').onclick=()=>run(async()=>{const p=await db.from('studio_projects').select('id').limit(1).single();if(p.error)throw new Error('Create/select a project first: '+p.error.message);return invoke({action:'queue',project_id:p.data.id,instruction:$('instruction').value,payload:{source:'development-ui'}})}).catch(()=>{});
 db.auth.onAuthStateChange(()=>refresh().catch(e=>setStatus(e.message)));refresh().catch(e=>setStatus(e.message));
 </script></body></html>
