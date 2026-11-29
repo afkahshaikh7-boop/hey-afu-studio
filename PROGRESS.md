@@ -17,6 +17,7 @@ Updated: 2026-11-29 (Asia/Muscat)
 - Configured private Supabase Storage bucket `studio-outputs` with owner-folder policies and signed downloads.
 - Added `config/integrations.json` with free-only policy, prioritized tools, repository inventory and explicit unverified statuses.
 - Added `src/integrations.js` with safe integration selection, policy validation and job-spec generation.
+- Added `tests/integrations.test.js` covering free-only policy, prioritized tool registration and live-trading/unverified-tool blocking.
 - Draft pull request remains open: https://github.com/afkahshaikh7-boop/hey-afu-studio/pull/1
 
 ## Working integrations
@@ -35,7 +36,8 @@ Updated: 2026-11-29 (Asia/Muscat)
 
 ## Tool and runtime status
 - FFmpeg, Manim, Remotion, Motion Canvas, Blender and ComfyUI are registered but remain `runtime_check_pending` or `worker_pending`.
-- The selected local execution runtime became unavailable during binary checks; no installation is claimed.
+- Purchased licenses do not establish a runtime, GPU worker or API allowance; no installation is claimed without an actual check.
+- The selected local execution runtime became unavailable during binary checks.
 - No provider key or zero-cost allowance is verified.
 - No GPU/CPU processing worker is connected.
 - No real video, image, music or voice output has been executed.
