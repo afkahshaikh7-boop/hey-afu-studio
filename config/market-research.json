@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "status": "planned",
+  "enabled": false,
+  "markets": [
+    {
+      "id": "crypto",
+      "examples": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ]
+    },
+    {
+      "id": "forex",
+      "examples": [
+        "EUR/USD",
+        "GBP/USD",
+        "USD/INR"
+      ]
+    },
+    {
+      "id": "india",
+      "examples": [
+        "NSE",
+        "BSE",
+        "NIFTY 50",
+        "SENSEX"
+      ]
+    },
+    {
+      "id": "commodities",
+      "examples": [
+        "gold",
+        "silver",
+        "crude oil"
+      ]
+    }
+  ],
+  "features": [
+    "historical data replay",
+    "virtual portfolios",
+    "historical indicator explanations",
+    "simulated fees and slippage",
+    "drawdown reports",
+    "multi-agent research summaries"
+  ],
+  "notebook": "HEY-AFU-MARKET-RESEARCH.ipynb",
+  "policy": {
+    "historicalOnly": true,
+    "liveTrading": false,
+    "realMoney": false,
+    "exchangeCredentials": false,
+    "paidRequests": false,
+    "requireDataLicenseReview": true,
+    "requireRuntimeTest": true,
+    "requireSecurityReview": true
+  },
+  "orchestration": "Hermes Agent candidate; disabled pending verification"
+}
