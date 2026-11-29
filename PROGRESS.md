@@ -2,7 +2,7 @@
 
 Updated: 2026-11-29
 
-## Verified project state
+## Earlier local-session project state
 - Latest GitHub main commit before this update: 255436011a41dd0d544f3ac3a97ed063ac8d4dad.
 - Repository registry has 25 candidates (14 creative, 11 educational financial research); all entries remain disabled and require review.
 - No local repository checkout is available. Installations in this session are isolated in /tmp and are not integrated into the studio or worker.
@@ -24,9 +24,9 @@ Updated: 2026-11-29
 
 ## Not completed / blockers
 - No third-party repository has been integrated into the studio worker. No local project checkout or deployed worker runtime was available; no placeholder adapters were added and no registry entry enabled.
-- No GPU/TPU available. ComfyUI, FreeVideo, Wan, SDXL, FLUX and large music/video models were not installed or run.
+- No GPU/TPU available in the earlier local environment. ComfyUI, FreeVideo, Wan, SDXL, FLUX and large music/video models were not installed or run.
 - Per-repository dependency and security review remains incomplete. The license-file screen does not replace manifest, transitive dependency, code behavior, model term, hardware, and free-quota checks.
-- No authorized Colab, Kaggle, Hugging Face, Google Cloud, Azure, Groq, OpenRouter, Google AI Studio, Vercel or Render session/quota could be verified or connected.
+- In the earlier session, no authorized Colab, Kaggle, Hugging Face, Google Cloud, Azure, Groq, OpenRouter, Google AI Studio, Vercel or Render session/quota could be verified or connected.
 - Authentication, owner isolation, job submission/claiming, private output upload/download, and quota monitoring are not verified end to end.
 - Existing production resources and user files were not changed. No paid credits, billing changes, AWS or Oracle Cloud were used.
 
@@ -37,3 +37,28 @@ Updated: 2026-11-29
 4. Resolve Cairo/Pango availability for Manim and rerun install/render.
 5. Complete project-by-project dependency, security, license, model-term, hardware, and quota reviews before enabling any entry.
 6. Align Supabase assistant queue, dashboard and worker payloads; implement secure processing, validation, persistence, and end-to-end access-control tests in preview.
+
+## Colab accelerator verification — 2026-11-29
+Actual computation was executed through the authorized Google Colab Cloud Browser session. Notebooks are stored in Google Drive; this is separate from the earlier local CPU-only environment above.
+
+| Notebook | Hardware observed | Execution evidence |
+|---|---|---|
+| [HEY-AFU-GPU.ipynb](https://colab.research.google.com/drive/1hZyuBBmlBtTheB-wraKJPB1U3eOC5eHt) | Intel Xeon 2.00 GHz, 2 logical CPUs, 12.67 GiB RAM; Tesla T4, 14.56 GiB usable VRAM; driver 580.82.07, CUDA 13.0; no TPU | NumPy CPU matrix test PASS; PyTorch 2.14.1+cu130 CUDA 512x512 matrix test PASS with synchronization and numeric assertion; CUDA procedural artwork + Pillow 11.3.0 PNG PASS; FFmpeg 6.1.1 H.264 video render PASS, 8,619 bytes |
+| [HEY-AFU-CPU.ipynb](https://colab.research.google.com/drive/1NnBwzwFCWgBW4XhEKr8mCMals4K93jBq) | Intel Xeon 2.20 GHz, 2 logical CPUs, 12.67 GiB RAM; PyTorch 2.14.1+cpu; CUDA false/build null, no GPU/VRAM, JAX cpu:0, no TPU | NumPy 256x256 matrix test PASS; Pillow 11.3.0 image render PASS; FFmpeg 6.1.1 synthetic 440 Hz audio test PASS, 176,478 bytes |
+
+GPU and CPU notebook save states confirmed “All changes saved.” These are procedural/synthetic smoke tests using preinstalled software, not generative-model installation or studio-worker integration. No registered integration was enabled.
+
+### TPU verification
+- [HEY-AFU-TPU.ipynb](https://colab.research.google.com/drive/1h3_fhSBGTzPLPgc4cJv0Y-tm_AMUa1KH): selected v5e-1 TPU; runtime reported v5e1 (Python 3).
+- CPU AMD EPYC 7B13, 24 logical CPUs, 47.05 GiB RAM. NVIDIA GPU/VRAM absent, nvidia-smi unavailable, CUDA unavailable/build null.
+- JAX 0.11.2 detected TPU_0; 512x512 matrix multiplication completed on TpuDevice(id=0), block_until_ready and numerical assertion PASS. CPU NumPy matrix test also PASS.
+- JAX procedural artwork computation completed on TpuDevice(id=0); Pillow 13.0.0 saved a 23,585-byte PNG. This verifies a small creative computation on TPU, not CUDA-only application compatibility.
+- Colab displayed a transparent-hugepages warning; tests still passed. No system settings were altered.
+- Save confirmed “Saved successfully!” and “All changes saved.”
+
+### Scope and resource policy
+- GPU tests ran first, CPU second, TPU third. Colab accepted all three runtime allocations without an observed quota/eligibility rejection; this does not guarantee future availability or permanent concurrency.
+- No upgrade, purchase, credits, AutoPay, AWS, Oracle Cloud, quota bypass, tunneling, keepalive loop, or permanent server was configured.
+- Notebook code and execution outputs persist in Drive. Generated test media lives in ephemeral runtime storage and can be recreated by rerunning cells.
+- These runs used preinstalled PyTorch/JAX/Pillow/FFmpeg. No new model weights, third-party creative repositories, studio-worker connection, or production deployment was tested in this session.
+- The earlier statements that no authorized Colab or accelerator was verified apply to the earlier local session; this section supersedes those statements for these Colab notebooks only.
