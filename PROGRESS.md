@@ -14,7 +14,8 @@ Updated: 2026-11-29 (Asia/Muscat)
 - Added hard policy restrictions for paid providers, AWS, Oracle Cloud and live trading.
 - Draft pull request: https://github.com/afkahshaikh7-boop/hey-afu-studio/pull/1
 
-- Added `src/research.js` for offline moving-average paper simulation; verified it contains no brokerage or live-order path.\n\n## Working integrations
+- Added `src/research.js` for offline moving-average paper simulation; verified it contains no brokerage or live-order path.
+- Added `package.json` and `tests/smoke.test.js`; local Node test run passed 3/3.\n\n## Working integrations
 - GitHub source control: verified.
 - Supabase authenticated backend and Edge Function: verified.
 - Existing job queue schema: available.
