@@ -22,23 +22,23 @@ Updated: 2026-11-29
 - Supabase health advisor: no findings. Security advisor: warning that leaked-password protection is disabled. No auth setting changed. Performance advisor: four unused indexes (informational).
 
 ## Not completed / blockers
-- No third-party creative repository or AI model has been installed, executed, or enabled. The 25 integrations remain disabled pending license, security, dependency, hardware, free-allowance, and runtime validation.
+- No third-party creative repository or AI model has been installed, executed, or enabled. Initial GitHub repository metadata review: of the 14 creative candidates, 12 report SPDX licenses (MIT, Apache-2.0 or GPL-2.0/GPL-3.0); Blender and Remotion report NOASSERTION. All listed repos report active, but this was not a dependency/security review. No candidate is approved for installation; license texts, dependencies, supply-chain risk, model terms, hardware, free allowance and runtime remain to be verified.
 - No AI-generated image, model-generated music, narration, subtitled video, or actual AI video was produced. Smoke media uses FFmpeg synthetic sources only.
 - No production queue job was run. Worker requires trusted server-only credentials, secure job-claim RPC, reviewed adapters, private storage upload and validation, recovery/timeouts, and confirmed free compute; these are not configured/verified in the current runtime.
-- Authentication, cross-user access control, signed download URLs, storage quota, and job submission are not end-to-end tested. Schema inspection alone is not proof of policy behavior.
-- No authorized Colab, Kaggle, Hugging Face, Google Cloud, Azure, Groq, OpenRouter, Google AI Studio, Vercel, or Render session/quota was available to verify here. Cloudflare identity was connected, but no account resources or allowances were inspected.
+- Authentication, cross-user access control, signed download URLs, storage quota, and job submission are not end-to-end tested. Schema inspection alone is not proof of policy behavior. A static contract mismatch exists: the Edge Function queues kind `assistant_orchestration` and `payload.instruction`, while `src/worker.js` only accepts video/music/animation/image and reads `payload.instructions`; worker cannot process that Edge Function job shape as written.
+- No authorized Colab, Kaggle, Hugging Face, Google Cloud, Azure, Groq, OpenRouter, Google AI Studio, Vercel, or Render session/quota was available to verify here. Cloudflare has one connected standard account and two Pages projects (production `hey-afu-studio`, separate `hey-afu-studio-dev`); the account has zero standalone Worker scripts. Provider quotas and billing entitlements were not verified.
 - Separate Cloudflare Pages preview project `hey-afu-studio-dev` verified: deployment 13b6111e succeeded for commit b2140f20a591dd6dc70f93f5d16121fe4b311db8 and included 23 files. Preview URL: https://13b6111e.hey-afu-studio-dev.pages.dev. Browser check confirmed the planner page renders and labels providers/backend/worker as not connected. This verifies publication and page load only; application-level authentication, database, storage, worker and download behavior remain untested. Mobile layout was not verified at a narrow viewport. Existing production site was not changed.
 - GitHub commit status check for b2140f2 returned no status checks; associated GitHub Actions workflow runs returned none.
 - Private repository contents could not be cloned locally, so no git commit was created during this turn.
 
 ## Next executable tasks
 1. Obtain an authorized local checkout or repository write workflow that supports full test execution and safe commits.
-2. Inspect existing database policies and the studio_claim_job function; perform authenticated owner-bound workflow tests using test accounts without modifying existing user data.
-3. Verify/configure a private studio-outputs bucket and owner-scoped policies, file and size validation, signed downloads, and quota reporting.
-4. Add or configure a trusted, free-only worker runtime; enforce claim deduplication, timeouts, retry caps, recovery and output persistence before completion.
-5. Review candidate licenses, supply-chain risk, dependencies and hardware needs; install only tools that pass review and actual runtime tests.
-6. Create output acceptance tests for generated image, original model audio, narration, subtitles, web/game prototypes, and verified compositions.
-7. Run an isolated preview deployment and acceptance checks before any production deployment.
+2. Align Edge Function, dashboard and worker job-kind/payload contracts, plus preview CORS configuration; verify in a local/test environment before any production function replacement.
+3. Add a trusted, free-only worker runtime with timeouts, resource limits, stale-job recovery, output validation and private persistence before completion.
+4. End-to-end test authentication and owner-only database/storage access using dedicated test accounts; test file limits, 600-second signed downloads and quota monitoring without touching existing user data.
+5. Complete license-text, dependency, security, hardware and quota reviews for creative candidates; install only selected tools after review and run actual adapter tests.
+6. Review the 11 financial repositories in detail while keeping them isolated for offline educational simulation only.
+7. Produce AI model outputs and website/game prototypes, then validate them and test a separate preview deployment end-to-end before considering production changes.
 
 ## Cost and safety
 - Additional budget remains ₹0. No paid plans, credits, billing changes, live trading, or production deployments were performed.
