@@ -3,50 +3,53 @@
 Updated: 2026-11-29 (Asia/Muscat)
 
 ## Completed and verified
-- Inspected private repository `main` with administrator, push, pull and maintain permissions.
-- Created isolated branch `dev/master-assistant-20261129`; production `main` was not modified.
+- Inspected private repository `afkahshaikh7-boop/hey-afu-studio` and preserved production `main`.
+- Created isolated branch `dev/master-assistant-20261129`; production was not modified.
 - Reviewed existing architecture and source files.
-- Supabase project `ocecwedcflmoifikgjdi` is active; existing five tables retain RLS.
-- Deployed Supabase Edge Function `assistant-orchestrator` with JWT verification enabled.
+- Supabase project `ocecwedcflmoifikgjdi` is ACTIVE_HEALTHY; existing five tables retain RLS.
+- Deployed Edge Function `assistant-orchestrator` with JWT verification enabled; current active version is 4.
 - Verified unauthenticated Edge Function requests return HTTP 401.
-- Added safe natural-language capability routing and authenticated queue submission.
-- Added mobile-friendly assistant UI with sign-in, planning, queue submission and job refresh.
+- Added safe natural-language routing, authenticated queue submission, cancellation, bounded retry, private signed downloads, and provider-status reporting.
+- Added mobile-friendly assistant UI with sign-in, planning, queue submission, job refresh, cancel and retry controls.
 - Added hard policy restrictions for paid providers, AWS, Oracle Cloud and live trading.
-- Draft pull request: https://github.com/afkahshaikh7-boop/hey-afu-studio/pull/1
-
-- Added `src/research.js` for offline moving-average paper simulation; verified it contains no brokerage or live-order path.
+- Added `src/research.js` for offline moving-average paper simulation; no brokerage or live-order path.
 - Added `package.json` and `tests/smoke.test.js`; local Node test run passed 3/3.
-- Created separate Cloudflare Pages development project `hey-afu-studio-dev` (free standard configuration) without changing production.\n\n## Working integrations
+- Created separate Cloudflare Pages development project `hey-afu-studio-dev`; production project remains separate.
+- Configured private Supabase Storage bucket `studio-outputs` with 50 MB limit, media/document MIME allowlist, owner-folder policies and signed-download support.
+- Draft pull request remains open: https://github.com/afkahshaikh7-boop/hey-afu-studio/pull/1
+
+## Working integrations
 - GitHub source control: verified.
-- Supabase authenticated backend and Edge Function: verified.
+- Supabase project and RLS: verified.
+- Supabase Edge Function v4: active; JWT required.
 - Existing job queue schema: available.
-- Development UI contains assistant calls to the Edge Function.
+- Development UI calls the Edge Function.
 - Provider-neutral routing: implemented.
+- Development Cloudflare deployment: connected to the development branch and deployed successfully in prior verification.
 
-## Tests
-- Cloudflare production endpoint: HTTP 200 previously verified.
-- Supabase project: ACTIVE_HEALTHY.
-- Edge Function without auth: HTTP 401, expected.
-- Development branch source inspection: assistant panel, sign-in call and Edge Function invocation all present.
-- Authenticated browser and mobile deployment tests: pending.
+## Latest provider readiness
+- Policy status: free-only, no paid requests, no AutoPay, no AWS, no Oracle Cloud, no live trading.
+- Gemini, Groq, Qwen, OpenRouter, GPT API and Hugging Face: not marked configured because no verified free allowance/authorized worker is present.
+- Processing worker: not connected. Colab/Kaggle notebooks are not used as unauthorized permanent servers.
 
-## Development deployment status
-
-- Development Pages project exists at `hey-afu-studio-dev.pages.dev` but has no deployment yet.
-- Git-connected project creation was blocked by Cloudflare's internal Git installation error; direct-upload deployment remains pending.
+## Tests and verification
+- Production website endpoint previously returned HTTP 200.
+- Supabase project status: ACTIVE_HEALTHY.
+- Edge Function unauthenticated request: HTTP 401, expected.
+- Local smoke tests: 3/3 passed.
+- Authenticated browser/mobile tests: pending because no secure authenticated session was provided in this execution.
+- Real media generation: not completed; no compatible authorized worker/provider is connected.
 
 ## Not completed
 - No AI provider key or zero-cost allowance is verified.
 - No GPU/CPU processing worker is connected.
 - No real video, image, music or voice generation has been executed.
-- Private Supabase Storage bucket `studio-outputs` is configured with a 50 MB limit, allowlisted media/document MIME types, and owner-folder RLS policies. Signed media download is not yet wired.
-- Production deployment remains unchanged.
-- No live brokerage access is configured.
+- No production deployment change or PR merge.
+- No live brokerage access is configured or allowed.
 
 ## Next tasks
-1. Create a separate Cloudflare development deployment from this branch.
-2. Run authenticated mobile smoke tests.
-3. Add private storage and signed-download adapter.
-4. Connect and verify an eligible free processing worker.
-5. Test a small output, then process the queued 60-second video.
-6. Review and merge only after development tests pass.
+1. Verify the latest development Cloudflare deployment and HTTP 200.
+2. Run authenticated mobile smoke tests after secure sign-in.
+3. Connect an eligible ephemeral free worker only through an authorized notebook/session.
+4. Test a small output, validate it, then consider the queued 60-second video.
+5. Review and merge only after development tests pass and deployment changes are authorized.
