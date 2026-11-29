@@ -15,7 +15,7 @@ Updated: 2026-11-29
 - Composition smoke: PASS; H.264/AAC MP4, 360x640, 5 seconds, 60,650 bytes. This is synthetic color and tone test media.
 - Local preview script: PASS; 360x640 H.264 MP4, 5 seconds. Temporary file path: /tmp/studio-preview-qLfCee/preview.mp4; not persisted to private storage.
 - Supabase project ocecwedcflmoifikgjdi is ACTIVE_HEALTHY in ap-south-1.
-- Supabase has five observed public tables: studio_projects, studio_jobs, studio_assets, studio_expenses, studio_logs. RLS is enabled on each. Current jobs query: one queued job.
+- Supabase has five observed public tables: studio_projects, studio_jobs, studio_assets, studio_expenses, studio_logs. RLS is enabled on each. Current jobs query: one queued job.\n- Storage bucket `studio-outputs` exists and is private (50 MiB/object); allowed MIME types include MP4/WebM, MPEG/WAV, PNG/JPEG, JSON and plain text. Owner-scoped SELECT/INSERT/UPDATE/DELETE policies are present. No real upload, signed URL or quota-monitoring workflow was exercised.\n- `studio_claim_job()` uses an atomic UPDATE over a `FOR UPDATE SKIP LOCKED` candidate, increments attempts and limits claims to attempts below 3. It is SECURITY INVOKER with EXECUTE granted to `service_role` only. No production claim was made; recovery for stale running jobs and worker timeout/resource handling are not verified.
 - Supabase health advisor: no findings. Security advisor: warning that leaked-password protection is disabled. No auth setting changed. Performance advisor: four unused indexes (informational).
 
 ## Not completed / blockers
@@ -24,7 +24,7 @@ Updated: 2026-11-29
 - No production queue job was run. Worker requires trusted server-only credentials, secure job-claim RPC, reviewed adapters, private storage upload and validation, recovery/timeouts, and confirmed free compute; these are not configured/verified in the current runtime.
 - Authentication, cross-user access control, signed download URLs, storage quota, and job submission are not end-to-end tested. Schema inspection alone is not proof of policy behavior.
 - No authorized Colab, Kaggle, Hugging Face, Google Cloud, Azure, Groq, OpenRouter, Google AI Studio, Vercel, or Render session/quota was available to verify here. Cloudflare identity was connected, but no account resources or allowances were inspected.
-- Separate Cloudflare Pages preview project `hey-afu-studio-dev` verified: deployment 13b6111e succeeded for commit b2140f20a591dd6dc70f93f5d16121fe4b311db8 and included 23 files. Preview URL: https://13b6111e.hey-afu-studio-dev.pages.dev. This verifies publication only; application-level authentication, database, storage, worker and download behavior remain untested. Existing production site was not changed.
+- Separate Cloudflare Pages preview project `hey-afu-studio-dev` verified: deployment 13b6111e succeeded for commit b2140f20a591dd6dc70f93f5d16121fe4b311db8 and included 23 files. Preview URL: https://13b6111e.hey-afu-studio-dev.pages.dev. Browser check confirmed the planner page renders and labels providers/backend/worker as not connected. This verifies publication and page load only; application-level authentication, database, storage, worker and download behavior remain untested. Mobile layout was not verified at a narrow viewport. Existing production site was not changed.
 - GitHub commit status check for b2140f2 returned no status checks; associated GitHub Actions workflow runs returned none.
 - Private repository contents could not be cloned locally, so no git commit was created during this turn.
 
