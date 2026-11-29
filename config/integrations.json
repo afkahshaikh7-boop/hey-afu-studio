@@ -1,0 +1,33 @@
+{
+  "policy": {
+    "free_only": true,
+    "paid_requests": false,
+    "autopay": false,
+    "aws": false,
+    "oracle": false,
+    "live_trading": false,
+    "financial_mode": "offline_simulation_only"
+  },
+  "tools": {
+    "ffmpeg": {"kind":"media","capabilities":["media.render","media.validate"],"command":"ffmpeg","status":"runtime_check_pending"},
+    "manim": {"kind":"animation","capabilities":["media.queue","animation.render"],"command":"manim","status":"runtime_check_pending"},
+    "remotion": {"kind":"animation","capabilities":["media.queue","animation.render"],"command":"npx remotion","status":"runtime_check_pending"},
+    "motion-canvas": {"kind":"animation","capabilities":["media.queue","animation.render"],"command":"npm exec motion-canvas","status":"runtime_check_pending"},
+    "blender": {"kind":"3d","capabilities":["media.queue","animation.render"],"command":"blender","status":"runtime_check_pending"},
+    "comfyui": {"kind":"image","capabilities":["image.queue","media.queue"],"endpoint":null,"status":"worker_pending"}
+  },
+  "repositories": {
+    "creative": [
+      "blender/blender","remotion-dev/remotion","motion-canvas/motion-canvas","ManimCommunity/manim",
+      "academa-labs/manimgx","alchaincyf/huashu-art-motion","cloveric/claude-drawing-skill",
+      "bangtutorial/bang-motion","NatronGitHub/Natron","Comfy-Org/ComfyUI","FlashML-org/FreeVideo",
+      "zhouxiaoka/autoclip","LottieFiles/dotlottie-web","haidrrrry/claude-remotion-skill"
+    ],
+    "financial_educational": [
+      "TauricResearch/TradingAgents","TauricResearch/Trading-R1","OpenBB-finance/OpenBB",
+      "tradingagents-report/tradingagents-report","dukesky/allpath-trading-agent","C12isme945/quant-agent",
+      "hummingbot/hummingbot","freqtrade/freqtrade","AI4Finance-Foundation/FinRL",
+      "alpacahq/agentic","alpacahq/alpaca-mcp-server"
+    ]
+  }
+}
