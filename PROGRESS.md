@@ -24,8 +24,8 @@ Updated: 2026-11-29
 - No production queue job was run. Worker requires trusted server-only credentials, secure job-claim RPC, reviewed adapters, private storage upload and validation, recovery/timeouts, and confirmed free compute; these are not configured/verified in the current runtime.
 - Authentication, cross-user access control, signed download URLs, storage quota, and job submission are not end-to-end tested. Schema inspection alone is not proof of policy behavior.
 - No authorized Colab, Kaggle, Hugging Face, Google Cloud, Azure, Groq, OpenRouter, Google AI Studio, Vercel, or Render session/quota was available to verify here. Cloudflare identity was connected, but no account resources or allowances were inspected.
-- No separate preview deployment was created; production site was not changed.
-- GitHub Actions and repository CI status were not verified.
+- Separate Cloudflare Pages preview project `hey-afu-studio-dev` verified: deployment 13b6111e succeeded for commit b2140f20a591dd6dc70f93f5d16121fe4b311db8 and included 23 files. Preview URL: https://13b6111e.hey-afu-studio-dev.pages.dev. This verifies publication only; application-level authentication, database, storage, worker and download behavior remain untested. Existing production site was not changed.
+- GitHub commit status check for b2140f2 returned no status checks; associated GitHub Actions workflow runs returned none.
 - Private repository contents could not be cloned locally, so no git commit was created during this turn.
 
 ## Next executable tasks
