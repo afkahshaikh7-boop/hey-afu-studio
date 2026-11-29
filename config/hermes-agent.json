@@ -1,0 +1,23 @@
+{
+  "repository": "NousResearch/hermes-agent",
+  "url": "https://github.com/NousResearch/hermes-agent",
+  "category": "orchestration",
+  "enabled": false,
+  "status": "review_required",
+  "intendedCapabilities": [
+    "creative workflow planning",
+    "development assistance",
+    "progress reporting"
+  ],
+  "policy": {
+    "paidRequests": false,
+    "requireLicenseReview": true,
+    "requireSecurityReview": true,
+    "requireRuntimeTest": true,
+    "requireFreeAllowanceVerification": true,
+    "unrestrictedShell": false,
+    "liveTrading": false,
+    "requireApprovalForConsequentialActions": true
+  },
+  "notes": "Candidate only; upstream identity, dependencies and runtime not yet verified. Keep isolated from production credentials. Use eligible authorized resources only."
+}
