@@ -13,5 +13,7 @@ export function createBackend(client, assistantFunction = 'assistant-orchestrato
     planAssistant(instruction) { return invokeAssistant({ action: 'plan', instruction }); },
     queueAssistant(project_id, instruction, payload = {}) { if (!project_id || typeof instruction !== 'string' || !instruction.trim() || instruction.length > 4000) throw new Error('Invalid assistant request'); return invokeAssistant({ action: 'queue', project_id, instruction, payload }); },
     signedDownload(path) { if (typeof path !== 'string' || !path.trim() || path.includes('..')) throw new Error('Invalid output path'); return invokeAssistant({ action: 'signed_download', path }); },
+    cancelJob(job_id) { if (!job_id) throw new Error('job_id required'); return invokeAssistant({ action: 'cancel', job_id }); },
+    retryJob(job_id) { if (!job_id) throw new Error('job_id required'); return invokeAssistant({ action: 'retry', job_id }); },
   };
 }
