@@ -1,0 +1,209 @@
+{
+  "version": 1,
+  "policy": {
+    "paidRequests": false,
+    "automaticInstallation": false,
+    "requireLicenseReview": true,
+    "requireSecurityReview": true,
+    "requireRuntimeTest": true
+  },
+  "integrations": [
+    {
+      "repository": "blender/blender",
+      "category": "creative",
+      "enabled": false,
+      "status": "review_required",
+      "url": "https://github.com/blender/blender"
+    },
+    {
+      "repository": "remotion-dev/remotion",
+      "category": "creative",
+      "enabled": false,
+      "status": "review_required",
+      "url": "https://github.com/remotion-dev/remotion"
+    },
+    {
+      "repository": "motion-canvas/motion-canvas",
+      "category": "creative",
+      "enabled": false,
+      "status": "review_required",
+      "url": "https://github.com/motion-canvas/motion-canvas"
+    },
+    {
+      "repository": "ManimCommunity/manim",
+      "category": "creative",
+      "enabled": false,
+      "status": "review_required",
+      "url": "https://github.com/ManimCommunity/manim"
+    },
+    {
+      "repository": "academa-labs/manimgx",
+      "category": "creative",
+      "enabled": false,
+      "status": "review_required",
+      "url": "https://github.com/academa-labs/manimgx"
+    },
+    {
+      "repository": "alchaincyf/huashu-art-motion",
+      "category": "creative",
+      "enabled": false,
+      "status": "review_required",
+      "url": "https://github.com/alchaincyf/huashu-art-motion"
+    },
+    {
+      "repository": "cloveric/claude-drawing-skill",
+      "category": "creative",
+      "enabled": false,
+      "status": "review_required",
+      "url": "https://github.com/cloveric/claude-drawing-skill"
+    },
+    {
+      "repository": "bangtutorial/bang-motion",
+      "category": "creative",
+      "enabled": false,
+      "status": "review_required",
+      "url": "https://github.com/bangtutorial/bang-motion"
+    },
+    {
+      "repository": "NatronGitHub/Natron",
+      "category": "creative",
+      "enabled": false,
+      "status": "review_required",
+      "url": "https://github.com/NatronGitHub/Natron"
+    },
+    {
+      "repository": "Comfy-Org/ComfyUI",
+      "category": "creative",
+      "enabled": false,
+      "status": "review_required",
+      "url": "https://github.com/Comfy-Org/ComfyUI"
+    },
+    {
+      "repository": "FlashML-org/FreeVideo",
+      "category": "creative",
+      "enabled": false,
+      "status": "review_required",
+      "url": "https://github.com/FlashML-org/FreeVideo"
+    },
+    {
+      "repository": "zhouxiaoka/autoclip",
+      "category": "creative",
+      "enabled": false,
+      "status": "review_required",
+      "url": "https://github.com/zhouxiaoka/autoclip"
+    },
+    {
+      "repository": "LottieFiles/dotlottie-web",
+      "category": "creative",
+      "enabled": false,
+      "status": "review_required",
+      "url": "https://github.com/LottieFiles/dotlottie-web"
+    },
+    {
+      "repository": "haidrrrry/claude-remotion-skill",
+      "category": "creative",
+      "enabled": false,
+      "status": "review_required",
+      "url": "https://github.com/haidrrrry/claude-remotion-skill"
+    },
+    {
+      "repository": "TauricResearch/TradingAgents",
+      "category": "educational_research",
+      "enabled": false,
+      "status": "review_required",
+      "execution": "offline historical simulation only",
+      "liveTrading": false,
+      "url": "https://github.com/TauricResearch/TradingAgents"
+    },
+    {
+      "repository": "TauricResearch/Trading-R1",
+      "category": "educational_research",
+      "enabled": false,
+      "status": "review_required",
+      "execution": "offline historical simulation only",
+      "liveTrading": false,
+      "url": "https://github.com/TauricResearch/Trading-R1"
+    },
+    {
+      "repository": "OpenBB-finance/OpenBB",
+      "category": "educational_research",
+      "enabled": false,
+      "status": "review_required",
+      "execution": "offline historical simulation only",
+      "liveTrading": false,
+      "url": "https://github.com/OpenBB-finance/OpenBB"
+    },
+    {
+      "repository": "tradingagents-report/tradingagents-report",
+      "category": "educational_research",
+      "enabled": false,
+      "status": "review_required",
+      "execution": "offline historical simulation only",
+      "liveTrading": false,
+      "url": "https://github.com/tradingagents-report/tradingagents-report"
+    },
+    {
+      "repository": "dukesky/allpath-trading-agent",
+      "category": "educational_research",
+      "enabled": false,
+      "status": "review_required",
+      "execution": "offline historical simulation only",
+      "liveTrading": false,
+      "url": "https://github.com/dukesky/allpath-trading-agent"
+    },
+    {
+      "repository": "C12isme945/quant-agent",
+      "category": "educational_research",
+      "enabled": false,
+      "status": "review_required",
+      "execution": "offline historical simulation only",
+      "liveTrading": false,
+      "url": "https://github.com/C12isme945/quant-agent"
+    },
+    {
+      "repository": "hummingbot/hummingbot",
+      "category": "educational_research",
+      "enabled": false,
+      "status": "review_required",
+      "execution": "offline historical simulation only",
+      "liveTrading": false,
+      "url": "https://github.com/hummingbot/hummingbot"
+    },
+    {
+      "repository": "freqtrade/freqtrade",
+      "category": "educational_research",
+      "enabled": false,
+      "status": "review_required",
+      "execution": "offline historical simulation only",
+      "liveTrading": false,
+      "url": "https://github.com/freqtrade/freqtrade"
+    },
+    {
+      "repository": "AI4Finance-Foundation/FinRL",
+      "category": "educational_research",
+      "enabled": false,
+      "status": "review_required",
+      "execution": "offline historical simulation only",
+      "liveTrading": false,
+      "url": "https://github.com/AI4Finance-Foundation/FinRL"
+    },
+    {
+      "repository": "alpacahq/agentic",
+      "category": "educational_research",
+      "enabled": false,
+      "status": "review_required",
+      "execution": "offline historical simulation only",
+      "liveTrading": false,
+      "url": "https://github.com/alpacahq/agentic"
+    },
+    {
+      "repository": "alpacahq/alpaca-mcp-server",
+      "category": "educational_research",
+      "enabled": false,
+      "status": "review_required",
+      "execution": "offline historical simulation only",
+      "liveTrading": false,
+      "url": "https://github.com/alpacahq/alpaca-mcp-server"
+    }
+  ]
+}
