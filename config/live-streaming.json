@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "department": "Live Streaming Studio",
+  "status": "planned_disabled",
+  "enabled": false,
+  "mode": "offline_preview_only",
+  "budgetINR": 0,
+  "tools": [
+    {
+      "repository": "ffplayout/ffplayout",
+      "role": "playlist playout",
+      "status": "review_required"
+    },
+    {
+      "repository": "FFmpeg/FFmpeg",
+      "role": "encoding and local media validation",
+      "status": "review_required"
+    },
+    {
+      "repository": "savonet/liquidsoap",
+      "role": "audio playlist automation",
+      "status": "review_required"
+    },
+    {
+      "repository": "obsproject/obs-studio",
+      "role": "optional manual production",
+      "status": "review_required"
+    }
+  ],
+  "features": [
+    "playlist scheduling",
+    "original licensed music library",
+    "animated background",
+    "now playing display",
+    "health monitoring",
+    "bounded recovery",
+    "manual stop"
+  ],
+  "activationRequirements": [
+    "license and dependency review",
+    "local encoding test",
+    "eligible authorized always-on host and quota check",
+    "YouTube channel and age eligibility verification",
+    "private secret storage",
+    "explicit broadcast approval"
+  ],
+  "policy": {
+    "publicBroadcast": false,
+    "automaticPublishing": false,
+    "paidRequests": false,
+    "automaticInstallation": false,
+    "allowQuotaBypass": false,
+    "storeCredentialsInGit": false
+  },
+  "hosting": {
+    "temporaryNotebooks": "offline tests only",
+    "cloudflarePages": "dashboard only",
+    "alwaysOnHost": "not verified"
+  }
+}
