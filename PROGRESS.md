@@ -62,3 +62,10 @@ GPU and CPU notebook save states confirmed “All changes saved.” These are pr
 - Notebook code and execution outputs persist in Drive. Generated test media lives in ephemeral runtime storage and can be recreated by rerunning cells.
 - These runs used preinstalled PyTorch/JAX/Pillow/FFmpeg. No new model weights, third-party creative repositories, studio-worker connection, or production deployment was tested in this session.
 - The earlier statements that no authorized Colab or accelerator was verified apply to the earlier local session; this section supersedes those statements for these Colab notebooks only.
+
+
+## Live Streaming Studio — 2026-11-30
+- Added `config/live-streaming.json` as a separate, disabled configuration for a proposed 24/7 original-music radio department. FFplayout, FFmpeg, Liquidsoap and OBS Studio are listed as review candidates. Existing 25-entry integration registry and its fixed-count tests remain unchanged.
+- Planned features: licensed playlists, animated background, now-playing display, stream health, bounded recovery and manual stop. No streaming worker or dashboard controls have been implemented or tested.
+- Activation requires license/security review, local encoding test, eligible always-on hosting, YouTube age/channel eligibility verification, private secret handling and explicit broadcast approval. Temporary notebooks are for offline testing only; no quota bypass or paid resources allowed.
+- No credentials stored, external stream initiated, or software installed in this update. Budget remains INR 0; continuous hosting is unresolved.
