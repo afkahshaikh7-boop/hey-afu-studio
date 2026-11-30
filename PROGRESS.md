@@ -110,3 +110,8 @@ GPU and CPU notebook save states confirmed “All changes saved.” These are pr
 
 ## Zero-budget API provider review — 2026-11-30
 - Added config/api-providers.json with seven disabled local or public API candidates, including local Ollama, llama.cpp, ComfyUI and public research services Wikimedia, Crossref, NASA public demo, and Open-Meteo (noncommercial only). No secrets, paid fallback or arbitrary provider URLs permitted. Hosted services with incompatible eligibility requirements are excluded. Provider terms, runtime checks and rate limits must be verified before activation. No API key was generated, connected or tested; no dashboard deployment or charges occurred.
+
+
+## Dual workspace design preview — 2026-11-30
+- Saved the standalone HTML design preview, including embedded cinematic artwork, as index.html on preview/dual-workspace; exact readback comparison passed. Minimal Light default, Cinematic switch, responsive layout code, shared local drafts, local workflow planner, and truthful pending hardware/agent indicators are included.
+- Chromium headless page-loading attempt timed out in this environment; browser interaction, responsive visual quality and persistence tests are still pending. No AI inference, live metrics, cloud queue, or publishing connection was added. Main branch and production deployment not changed by this work. Budget INR 0.
