@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "observed_date": "2026-11-30",
+  "environment": "isolated local session",
+  "python": "3.13.5",
+  "node": "22.16.0",
+  "ram_mib": 5947,
+  "gpu": {
+    "status": "not_detected",
+    "devices": []
+  },
+  "tpu": "not_tested",
+  "packages": {
+    "dspy": null,
+    "fastapi": "0.128.2",
+    "langgraph": null,
+    "librosa": "0.11.0",
+    "litellm": null,
+    "numpy": "2.3.5",
+    "opencv-python": "4.13.0.92",
+    "prefect": null,
+    "pytest": "9.0.2",
+    "smolagents": null,
+    "torch": "2.10.0+cpu",
+    "transformers": null
+  },
+  "commands_present": {
+    "blender": false,
+    "ffmpeg": true,
+    "ffprobe": true,
+    "hermes": false,
+    "ollama": false,
+    "uv": true
+  },
+  "free_quota": "not_verified",
+  "runtime_tests": "not_performed_by_probe",
+  "probe_regression_tests": {
+    "passed": 4,
+    "failed": 0
+  },
+  "installation": {
+    "new_third_party_installs": 0,
+    "blocked_by": "DNS resolution unavailable for github.com and pypi.org"
+  },
+  "supabase": {
+    "status": "ACTIVE_HEALTHY",
+    "region": "ap-south-1",
+    "tables": 5,
+    "rls_enabled_tables": 5
+  },
+  "deployment": "not_attempted",
+  "next_action": "Review pinned Hermes and Ollama versions in an authorized network-enabled CPU environment, then install and run bounded local inference test."
+}
