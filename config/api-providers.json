@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "budgetINR": 0,
+  "mode": "review_only",
+  "policy": {
+    "enabledByDefault": false,
+    "paidFallback": false,
+    "requireEligibility": true,
+    "requireTermsReview": true,
+    "requireRuntimeTest": true,
+    "storeSecretsInGit": false,
+    "serverSideCredentialsOnly": true,
+    "stopOnQuotaExhaustion": true,
+    "allowArbitraryProviderUrls": false
+  },
+  "providers": [
+    {
+      "id": "ollama-local",
+      "purpose": "Local text inference",
+      "keyRequired": false,
+      "status": "runtime_pending",
+      "enabled": false
+    },
+    {
+      "id": "llama-cpp-local",
+      "purpose": "Local text inference",
+      "keyRequired": false,
+      "status": "runtime_pending",
+      "enabled": false
+    },
+    {
+      "id": "comfyui-local",
+      "purpose": "Creative workflows",
+      "keyRequired": false,
+      "status": "runtime_pending",
+      "enabled": false
+    },
+    {
+      "id": "wikimedia",
+      "purpose": "Public reference research",
+      "keyRequired": false,
+      "status": "review_pending",
+      "docs": "https://www.mediawiki.org/wiki/Wikimedia_APIs/Access_policy",
+      "enabled": false
+    },
+    {
+      "id": "crossref",
+      "purpose": "Scholarly metadata",
+      "keyRequired": false,
+      "status": "review_pending",
+      "docs": "https://api.crossref.org/",
+      "enabled": false
+    },
+    {
+      "id": "nasa-public-demo",
+      "purpose": "Space and science research",
+      "keyRequired": false,
+      "status": "review_pending",
+      "docs": "https://api.nasa.gov/",
+      "enabled": false
+    },
+    {
+      "id": "open-meteo",
+      "purpose": "Noncommercial weather research only",
+      "keyRequired": false,
+      "status": "review_pending",
+      "docs": "https://open-meteo.com/",
+      "enabled": false
+    }
+  ],
+  "excludedHostedProviders": "Services with incompatible age or eligibility terms are not configured. Do not bypass account restrictions."
+}
