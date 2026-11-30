@@ -1,0 +1,79 @@
+{
+  "date": "2026-11-30",
+  "scope": "read-only cloud audit and isolated local execution tests",
+  "budget_inr": 0,
+  "github": {
+    "registry_candidates": 25,
+    "creative": 14,
+    "educational_research": 11,
+    "enabled": 0,
+    "source_reviewed": [
+      "PROGRESS.md",
+      "config/integrations.json",
+      "src/integrations.js",
+      "package.json",
+      "scripts/verify-local.mjs",
+      "tools/media_qc/queue_runner.py",
+      "tools/media_qc/media_qc.py"
+    ]
+  },
+  "supabase": {
+    "region": "ap-south-1",
+    "status": "ACTIVE_HEALTHY",
+    "public_tables": 5,
+    "rls_enabled_tables": 5,
+    "security_warnings": [
+      "auth_leaked_password_protection"
+    ],
+    "mutations": 0
+  },
+  "drive": {
+    "notebooks_confirmed": [
+      "HEY-AFU-CPU.ipynb",
+      "HEY-AFU-GPU.ipynb",
+      "HEY-AFU-TPU.ipynb"
+    ],
+    "active_runtime_verified": false
+  },
+  "local": {
+    "python": "3.13.5",
+    "logical_cpus": 5,
+    "memory_kib": 6090668,
+    "torch": "2.10.0+cpu",
+    "cuda": false,
+    "torch_matrix_test": "pass",
+    "integration_gate_tests": {
+      "passed": 6,
+      "failed": 0,
+      "scope": "isolated copy of fetched source with synthetic fixtures"
+    },
+    "dns_failed": [
+      "github.com",
+      "pypi.org",
+      "huggingface.co"
+    ],
+    "missing": [
+      "Hermes Agent",
+      "Ollama",
+      "LangGraph",
+      "Smolagents",
+      "DSPy",
+      "Prefect",
+      "LiteLLM"
+    ],
+    "new_installations": 0
+  },
+  "next": {
+    "action": "Review pinned Hermes release and dependencies, then install and test Hermes and a small Qwen model using Ollama in an authorized network-enabled CPU notebook.",
+    "blocker": "Current local runtime lacks download-host DNS; Colab execution is unavailable through the present connectors.",
+    "require": [
+      "license review",
+      "dependency security review",
+      "quota verification",
+      "actual inference and delegation test"
+    ]
+  },
+  "production_deployment": false,
+  "publishing": false,
+  "financial_execution": false
+}
