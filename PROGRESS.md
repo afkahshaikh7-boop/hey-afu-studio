@@ -69,3 +69,10 @@ GPU and CPU notebook save states confirmed “All changes saved.” These are pr
 - Planned features: licensed playlists, animated background, now-playing display, stream health, bounded recovery and manual stop. No streaming worker or dashboard controls have been implemented or tested.
 - Activation requires license/security review, local encoding test, eligible always-on hosting, YouTube age/channel eligibility verification, private secret handling and explicit broadcast approval. Temporary notebooks are for offline testing only; no quota bypass or paid resources allowed.
 - No credentials stored, external stream initiated, or software installed in this update. Budget remains INR 0; continuous hosting is unresolved.
+
+
+### Offline radio preview implementation — 2026-11-30
+- Added `scripts/radio-preview.mjs` and updated `config/live-streaming.json` to `offline_preview_tested`; public broadcasting and automatic publishing remain disabled.
+- Actual local runtime: Node.js 22.16.0, FFmpeg/FFprobe 7.1.5. Rendered a 60.000-second local preview with the existing Midnight Window WAV, original procedural city artwork and moving audio waveform. H.264 1280x720 at 24 fps, AAC 48 kHz; 4,575,849 bytes. FFprobe metadata inspection and full FFmpeg decode passed. Output SHA-256: 773f799f96969195f52c6cd4947e8915b66f2f0a4fe90ae6bf0598e38a8b2444.
+- Local negative tests: existing output overwrite refused; nonlocal URL input refused; no negative-test output created. No network broadcast was attempted. Preview media was delivered in chat and not committed to GitHub.
+- FFplayout, Liquidsoap, OBS and Hermes integration not installed or tested here. Playlist scheduling, stream health/recovery, live dashboard controls, always-on hosting and channel eligibility remain pending. No paid resources used, no secrets stored, no YouTube broadcast started. Existing creative integration registry unchanged.
