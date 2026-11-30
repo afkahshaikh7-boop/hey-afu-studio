@@ -1,7 +1,7 @@
 {
   "version": 1,
   "department": "Live Streaming Studio",
-  "status": "planned_disabled",
+  "status": "offline_preview_tested",
   "enabled": false,
   "mode": "offline_preview_only",
   "budgetINR": 0,
@@ -14,7 +14,7 @@
     {
       "repository": "FFmpeg/FFmpeg",
       "role": "encoding and local media validation",
-      "status": "review_required"
+      "status": "local_encoding_test_passed_only"
     },
     {
       "repository": "savonet/liquidsoap",
@@ -56,5 +56,15 @@
     "temporaryNotebooks": "offline tests only",
     "cloudflarePages": "dashboard only",
     "alwaysOnHost": "not verified"
+  },
+  "offlinePreview": {
+    "script": "scripts/radio-preview.mjs",
+    "status": "passed_local_test",
+    "maxDurationSeconds": 60,
+    "video": "1280x720 H.264 24fps",
+    "audio": "AAC 48000Hz",
+    "localInputsOnly": true,
+    "overwriteAllowed": false,
+    "fullDecodePassed": true
   }
 }
