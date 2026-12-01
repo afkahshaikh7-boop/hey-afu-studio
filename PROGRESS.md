@@ -137,3 +137,11 @@ GPU and CPU notebook save states confirmed “All changes saved.” These are pr
 3. Review Hermes upstream code and permission model; design allowlisted workflow-only tools before any install or connection. Keep filesystem/network access restricted and require human approval for external effects.
 4. Continue voice and creative tools one at a time in separate authorized notebooks, recording failures and generated test artifacts; preserve the current CPU/GPU/TPU notebooks.
 5. Reconcile dashboard, worker, owner-scoped storage and security tests only after an authorized checkout/preview environment is available.
+
+
+## Notebook staging milestone — 2026-12-01
+- Recovered existing HEY-AFU-notebooks.zip from the file library. Extracted exactly 33 notebook JSON files, verified nbformat 4 and cells present; the files contain phase-one hardware preflight scaffolds, not completed installation workflows.
+- Uploaded all 33 additional files to the existing [Colab Notebooks Drive folder](https://drive.google.com/drive/folders/1tw3AQ9Z2CXq4wQViYtpfee3vTRTF_6V6); read-back listing confirmed all 36 planned notebook filenames including the three original accelerator notebooks, which were untouched. Two unrelated Untitled notebooks were left alone.
+- Per-notebook Colab opening links are recorded in `config/notebook-plan.json`. These are links constructed from verified Drive file IDs; opening in Colab and runtime allocation have not been verified for the new files.
+- No Kaggle notebook was created; no authorized Kaggle or Colab execution session or Work browser launcher was exposed to this chat. Drive staging provides an import source for eligible Kaggle sessions. No new quota/hardware verification, installation, model download, execution, worker integration or deployment occurred. No paid resource used. Financial education remains offline only.
+- Next: confirm eligibility and free runtime availability; allocate appropriate notebook subsets to Colab and Kaggle without duplicating runtime installations, run preflights sequentially, then review and install Voice Studio first.
