@@ -208,3 +208,10 @@ GPU and CPU notebook save states confirmed “All changes saved.” These are pr
 - Official `NousResearch/hermes-agent` shallow checkout completed at commit `281f70201eb1b51ef68d8024c6d901a30dd34867`; LICENSE header reported MIT. `uv python install 3.14` and `uv sync --python 3.14 --frozen` completed in `/content/hey-afu-hermes/.venv`; CLI exists and ran.
 - `hermes doctor` exited 1. Reported four setup issues: missing configuration `.env`, missing user CLI symlink, model API configuration, and user PATH. Optional tools and several providers are unconfigured. Do not equate dependency installation with successful AI inference.
 - No model provider, model weights, authenticated worker transport, end-to-end chat response or persistent host was configured or tested. Existing Supabase assistant planner is separate from Hermes and reports worker disconnected; dashboard remains explicitly offline. No paid services used. Colab installation is ephemeral and must be repeated after runtime recycling.
+
+
+## Hermes handover preparation — 2026-12-02 (Asia/Muscat)
+- Created `HERMES_HANDOFF.md` in the private repository with project inventory, verified installation evidence, direct-upload deployment detail, notebook IDs, free-budget rules, unfinished work and restricted agent workflow. No secrets included.
+- Updated `config/hermes-agent.json`: `enabled` remains false; status reflects an ephemeral installation with unverified inference and disconnected worker.
+- Added handover cells to the existing AGENT-1 notebook without changing its Drive ID or erasing prior execution results. Ran the new cell in the existing CPU runtime; wrote `/content/HEY-AFU-HERMES-HANDOFF.md` (6,342 bytes). That runtime copy is ephemeral; the repository document and notebook cell persist.
+- No model API key, local model inference, Hermes conversation, secure worker connection or unattended agent continuation occurred. Dashboard still presents planner output and the correct offline label. Next: configure an authorized zero-cost model privately and test one local response, then implement authenticated worker transport and verify an end-to-end reply.
