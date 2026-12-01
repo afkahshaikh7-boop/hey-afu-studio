@@ -110,3 +110,30 @@ GPU and CPU notebook save states confirmed “All changes saved.” These are pr
 
 ## Zero-budget API provider review — 2026-11-30
 - Added config/api-providers.json with seven disabled local or public API candidates, including local Ollama, llama.cpp, ComfyUI and public research services Wikimedia, Crossref, NASA public demo, and Open-Meteo (noncommercial only). No secrets, paid fallback or arbitrary provider URLs permitted. Hosted services with incompatible eligibility requirements are excluded. Provider terms, runtime checks and rate limits must be verified before activation. No API key was generated, connected or tested; no dashboard deployment or charges occurred.
+
+
+## Continuation update — 2026-12-01 (offline research notebook and repository review)
+
+### Offline educational research notebook
+- Added `HEY-AFU-RESEARCH.ipynb` at the repository root. It creates 252 deterministic synthetic business-day prices (seed 20261201), daily returns, SMA20/SMA50, drawdown, and illustrative summary metrics. The notebook contains no network data fetches, credentials, broker/exchange libraries, MCP servers, or order commands.
+- Executed every code cell in this workspace's Python 3.12.14 environment. Installed environment versions observed: NumPy 2.3.5, pandas 2.2.3, Matplotlib 3.10.8, SciPy 1.17.0. Notebook execution passed and generated 252 rows; CSV in the scratch workspace: `outputs/research/synthetic_prices.csv` (30,603 bytes). Values are fictional and are not historical market results or financial advice.
+- Notebook has not been opened or run in Google Colab and output has not been copied to Drive. No Drive session/tool or authorized notebook runtime was available in this turn. The notebook cell writes to `/content/HEY-AFU-RESEARCH` when run in Colab; the operator must explicitly copy to Drive if desired.
+- The prior 2026-11-29 GPU/CPU/TPU notebook links and hardware test records above remain the latest verified accelerator runs. No existing notebook was replaced.
+
+### Review of 11 requested educational research repositories
+- GitHub metadata confirmed each repository is public and non-archived at review time; OpenBB's canonical repository returned as `openbq-org/OpenBB` (develop branch).
+- Repository LICENSE files observed: Apache-2.0 for TradingAgents, Trading-R1, OpenBB, tradingagents-report, Hummingbot and Alpaca MCP server; MIT for allpath-trading-agent, quant-agent, FinRL and Alpaca agentic; GPL-3.0 for Freqtrade. This is a license-file identification only; it does not establish dependency/model/data licenses or deployment eligibility.
+- README/dependency screening: TradingAgents and Trading-R1 document provider/API key setup (Tauric and/or commercial/provider model keys); OpenBB uses optional data-source integrations and documents Python 3.11–3.14; tradingagents-report's full market-source setup may require paid API credentials, although README describes fallback sources; allpath-trading-agent documents an offline sample demo using simulated fills plus a separate broker/LLM setup path; quant-agent documents paper/backtest defaults and Python 3.11+ with live path described as deliberately blocked; Hummingbot and Freqtrade are trading applications with explicit exchange/live paths; FinRL includes trading and Alpaca support; Alpaca agentic and Alpaca MCP server are explicitly API/MCP tooling for Alpaca market/trading/broker services. No candidate was installed or executed in this environment.
+- Decision: all 11 remain disabled. Any later testing must use offline fixtures or synthetic/historical files, strip broker/network capabilities, and run in a disposable isolated environment. No real accounts, API keys, live market feed, orders, or transactions were used.
+
+### Broader studio task status
+- This turn did not install or runtime-test Piper, Kokoro, Coqui XTTS, OpenVoice, Whisper, Demucs, Hermes, ACE-Step, MusicGen, FluidSynth, Audacity, ComfyUI/model weights, AI video models, Blender/Manim/Remotion/Motion Canvas/dotLottie, editing tools, website/game tooling, or central workers. The task environment exposed no repository checkout and no authorized Colab/Drive runtime; local hardware/model installs therefore remain unverified.
+- Existing GitHub history documents prior isolated/synthetic tests for Blender, dotLottie, Motion Canvas, Manim attempt, FFmpeg, media QC and offline queue. Those prior results are preserved above; they do not count as new tests or worker integration.
+- No install/build/test actions were attempted against third-party code during this update. No registry integration was enabled, no production deployment or Supabase change occurred, and no paid resource, credit, account secret, live trading path, or unrestricted agent permission was introduced.
+
+### Remaining work
+1. Open and run the research notebook in an eligible authorized Colab CPU runtime, save generated outputs to Drive, and record observed versions/output hashes.
+2. Complete per-repository manifest, transitive dependency, source behavior, data/API and security review before isolated tests; prioritize candidates with genuine offline demos and no account setup.
+3. Review Hermes upstream code and permission model; design allowlisted workflow-only tools before any install or connection. Keep filesystem/network access restricted and require human approval for external effects.
+4. Continue voice and creative tools one at a time in separate authorized notebooks, recording failures and generated test artifacts; preserve the current CPU/GPU/TPU notebooks.
+5. Reconcile dashboard, worker, owner-scoped storage and security tests only after an authorized checkout/preview environment is available.
