@@ -3,7 +3,7 @@
   "url": "https://github.com/NousResearch/hermes-agent",
   "category": "orchestration",
   "enabled": false,
-  "status": "review_required",
+  "status": "installed_ephemeral_inference_unverified",
   "intendedCapabilities": [
     "creative workflow planning",
     "development assistance",
@@ -19,5 +19,14 @@
     "liveTrading": false,
     "requireApprovalForConsequentialActions": true
   },
-  "notes": "Candidate only; upstream identity, dependencies and runtime not yet verified. Keep isolated from production credentials. Use eligible authorized resources only."
+  "notes": "Hermes dependencies installed and CLI launched in temporary Colab CPU runtime. No model provider, inference or secure worker transport tested. See HERMES_HANDOFF.md and PROGRESS.md.",
+  "installEvidence": {
+    "notebook": "HEY-AFU-AGENT-1.ipynb",
+    "driveFileId": "1u0F6UjPp1h91FZtDcn2PCQk2pKs4tq3a",
+    "sourceCommit": "281f70201eb1b51ef68d8024c6d901a30dd34867",
+    "python": "3.14",
+    "doctorExitCode": 1,
+    "verifiedAt": "2026-12-02",
+    "workerConnected": false
+  }
 }
