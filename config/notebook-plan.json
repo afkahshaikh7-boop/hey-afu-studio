@@ -1,5 +1,5 @@
 {
-  "status": "all_planned_files_staged_in_drive",
+  "status": "drive_notebook_files_present_runtime_pending",
   "preserve": [
     "HEY-AFU-CPU.ipynb",
     "HEY-AFU-GPU.ipynb",
@@ -11,24 +11,36 @@
       "notebooks": [
         {
           "name": "HEY-AFU-VOICE-1.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/1a2VOgKobuo0NKHz14GeFeM7ig0g55IYG",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1k1I7gTQtxbUyLOnPjW5FNBlp4NYQ0DCZ",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1k1I7gTQtxbUyLOnPjW5FNBlp4NYQ0DCZ",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         },
         {
           "name": "HEY-AFU-VOICE-2.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/17Ytc5lQ_y58g03eFJC09eRctK5PzQZsq",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1kvzT0RGrQW76u80lcGYuQxzqcuWKwH64",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1kvzT0RGrQW76u80lcGYuQxzqcuWKwH64",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         },
         {
           "name": "HEY-AFU-VOICE-3.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/16k5EE0NPhNl0Qnbq-ErYUmNi1-sVoqPT",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1a8FQwJ90oqWBozUkqJKpk_33Fw0jwa6m",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1a8FQwJ90oqWBozUkqJKpk_33Fw0jwa6m",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         }
       ]
     },
@@ -37,24 +49,36 @@
       "notebooks": [
         {
           "name": "HEY-AFU-MUSIC-1.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/1PwhRhcABLGI848eyN3rcSznp44lcfOqg",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1ro-8TpLOD1-iE8h-87w9m5WrChf170AT",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1ro-8TpLOD1-iE8h-87w9m5WrChf170AT",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         },
         {
           "name": "HEY-AFU-MUSIC-2.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/1YmD5mIRtg2_mW3oNCbuzU105e762doIR",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1faDJFcu0g7AHQXuApPD7iAXJovdeoA61",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1faDJFcu0g7AHQXuApPD7iAXJovdeoA61",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         },
         {
           "name": "HEY-AFU-MUSIC-3.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/1XBnxJ_pf22A9pzleXlWy0BDH4a6Hv4nq",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1v6orwa1IwNpwovZVvZa4GC_Lk-pwyIBP",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1v6orwa1IwNpwovZVvZa4GC_Lk-pwyIBP",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         }
       ]
     },
@@ -63,17 +87,25 @@
       "notebooks": [
         {
           "name": "HEY-AFU-COMFYUI-1.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/14fTW5ckeB3Y8TdM_aWxsVr6qC8pVtEla",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1Kf5UJLoXJfgt5n4hukoG61HC3re43v34",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1Kf5UJLoXJfgt5n4hukoG61HC3re43v34",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         },
         {
           "name": "HEY-AFU-COMFYUI-2.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/10puciE0t9ous79J9dnvXp5Mn5X2yBRUR",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1yWgqPg3A_1Z1Cmbb798cE4ZiY-UKDIZY",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1yWgqPg3A_1Z1Cmbb798cE4ZiY-UKDIZY",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         }
       ]
     },
@@ -82,31 +114,47 @@
       "notebooks": [
         {
           "name": "HEY-AFU-FREEFIELD-1.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/1wSewT8MaQUZbGc88EHZV0wjJo7jpKrjW",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1PcuLtxWOAZd7bmw4mfTt1oNysCVKsaok",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1PcuLtxWOAZd7bmw4mfTt1oNysCVKsaok",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         },
         {
           "name": "HEY-AFU-FREEFIELD-2.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/1TdHET-P_baBiRSolTJOA22UNysUw3ucY",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1gTac2l0hgnLVSUX2ktgXq4kxTRWg2Xg0",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1gTac2l0hgnLVSUX2ktgXq4kxTRWg2Xg0",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         },
         {
           "name": "HEY-AFU-FREEFIELD-3.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/1oFsWiQE0dEJ2eKoF97PowwIg1qz5YDBf",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1xMVoi6Zh_1cyWj9GcRqFmu6BNhWk7R5I",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1xMVoi6Zh_1cyWj9GcRqFmu6BNhWk7R5I",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         },
         {
           "name": "HEY-AFU-FREEFIELD-4.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/1TjviD2VkH6zoP_loPNhAlOXQNLGrV9xN",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1YcXV98TgWEU2slAF5CHdsjOvw9e5eZeU",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1YcXV98TgWEU2slAF5CHdsjOvw9e5eZeU",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         }
       ]
     },
@@ -115,24 +163,36 @@
       "notebooks": [
         {
           "name": "HEY-AFU-VIDEO-1.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/1OMO3gFp68erGbFupF_YpaTKHUKwS2pHC",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1WrxkXRaamRxk8K8Z5I9QX8FTVyvCV0hy",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1WrxkXRaamRxk8K8Z5I9QX8FTVyvCV0hy",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         },
         {
           "name": "HEY-AFU-VIDEO-2.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/1YrfcOWYJWUZKZWnjFSA9Xafcske4RnkE",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1X3avLkvIfMb7V011GUtLgpnGykI2WHzo",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1X3avLkvIfMb7V011GUtLgpnGykI2WHzo",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         },
         {
           "name": "HEY-AFU-VIDEO-3.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/1MvYbhJiFnPh7OQtujCaAG7JC87X6obv3",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/11SUqMgiHWiWJqLtjwO3FqNRoH93JWf73",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "11SUqMgiHWiWJqLtjwO3FqNRoH93JWf73",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         }
       ]
     },
@@ -141,24 +201,36 @@
       "notebooks": [
         {
           "name": "HEY-AFU-ANIMATION-1.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/1IaspS5XXaoq5VoblswhLY6Nu3qDQb4no",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1S3aSh6qWcKB5-o1HpV-Ja-BkPu8ZWeN-",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1S3aSh6qWcKB5-o1HpV-Ja-BkPu8ZWeN-",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         },
         {
           "name": "HEY-AFU-ANIMATION-2.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/1MVwrsJqDdDqgbqm8EwvrBujXCe-t8Uap",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1HEgt8G4EQmTQinegqD96f8FKREuih3in",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1HEgt8G4EQmTQinegqD96f8FKREuih3in",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         },
         {
           "name": "HEY-AFU-ANIMATION-3.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/1GRo46her7axFnUmV70HRAlBw8Q1yId8v",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1PfuEQxSHZnwLauFsrRml75hmlQBL4vZq",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1PfuEQxSHZnwLauFsrRml75hmlQBL4vZq",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         }
       ]
     },
@@ -167,17 +239,25 @@
       "notebooks": [
         {
           "name": "HEY-AFU-EDITING-1.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/1z1GOzUTNOLmUy4hK_FPIlGY7rvJUZKx0",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1PVgzJHzO_KRbAmc-4yGfr5Gidq3lV6Ie",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1PVgzJHzO_KRbAmc-4yGfr5Gidq3lV6Ie",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         },
         {
           "name": "HEY-AFU-EDITING-2.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/1wVIRy0oQkxAwbd7OKiEgb_ebYP_JuM9B",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1Qgnc67cGgK4RgMH9TvLNijEVbi8a8CPs",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1Qgnc67cGgK4RgMH9TvLNijEVbi8a8CPs",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         }
       ]
     },
@@ -186,24 +266,36 @@
       "notebooks": [
         {
           "name": "HEY-AFU-AGENT-1.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/1yl4tMX1BzNa05zxWmeqDBZ7OUDb7n2KM",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1u0F6UjPp1h91FZtDcn2PCQk2pKs4tq3a",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1u0F6UjPp1h91FZtDcn2PCQk2pKs4tq3a",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         },
         {
           "name": "HEY-AFU-AGENT-2.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/1CN9y1aA9xsNei_nQDLn6kHmFLUmbgyZn",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/10zn1BgiuUIRp0DC24sWxcjhElrKxIDIJ",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "10zn1BgiuUIRp0DC24sWxcjhElrKxIDIJ",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         },
         {
           "name": "HEY-AFU-AGENT-3.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
+          "status": "drive_file_present_runtime_pending",
           "colabUrl": "https://colab.research.google.com/drive/1nRaRP07cK9Z8FZp7aZSQgI1GTcRNJn8e",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1nRaRP07cK9Z8FZp7aZSQgI1GTcRNJn8e",
+          "driveCopies": 1,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         }
       ]
     },
@@ -212,24 +304,36 @@
       "notebooks": [
         {
           "name": "HEY-AFU-DEEP-RESEARCH-1.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
+          "status": "drive_file_present_runtime_pending",
           "colabUrl": "https://colab.research.google.com/drive/1TBllEBSf4Jg-TU5YTCv_wmVFDhOC90_w",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1TBllEBSf4Jg-TU5YTCv_wmVFDhOC90_w",
+          "driveCopies": 1,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         },
         {
           "name": "HEY-AFU-DEEP-RESEARCH-2.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/1yieJB5Fc6j9MnMLjGRqwo-dgQMlqwMpr",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/11gzQkk_gBqudl8iKhiTa1D3C1lDhANIg",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "11gzQkk_gBqudl8iKhiTa1D3C1lDhANIg",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         },
         {
           "name": "HEY-AFU-DEEP-RESEARCH-3.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/1wIiecpjgOG5PpuaAK6HWWp3580YTVCdj",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1XFuOLuV_5jhjbEaWQkdwmzRcBItb_eeN",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1XFuOLuV_5jhjbEaWQkdwmzRcBItb_eeN",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         }
       ]
     },
@@ -238,24 +342,36 @@
       "notebooks": [
         {
           "name": "HEY-AFU-MARKET-EDUCATION-1.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/1DuZtkfMW2yvSNd26CW0Lc8LO9wLYD3WB",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1GdIkDzDMp0jqOPncZYoW_2X2cOhToS0C",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1GdIkDzDMp0jqOPncZYoW_2X2cOhToS0C",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         },
         {
           "name": "HEY-AFU-MARKET-EDUCATION-2.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/14yerCZBaKsvXGhXpCF4NzsfNNSZ9oKXn",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1BUjarJ-Q3qagdjGkhGNV_XAu9h9hpbTM",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1BUjarJ-Q3qagdjGkhGNV_XAu9h9hpbTM",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         },
         {
           "name": "HEY-AFU-MARKET-EDUCATION-3.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/1hmUAUUjoacJFX8PDD2AP6B06xuLyD5in",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1r6yAmQI1V18srCTjIIVq3wPiQpTluFhk",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1r6yAmQI1V18srCTjIIVq3wPiQpTluFhk",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         }
       ]
     },
@@ -264,17 +380,25 @@
       "notebooks": [
         {
           "name": "HEY-AFU-DEVELOPMENT-1.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
+          "status": "drive_file_present_runtime_pending",
           "colabUrl": "https://colab.research.google.com/drive/15hMyDcn4_pC14M79Pd6-hQnxOLOApEbx",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "15hMyDcn4_pC14M79Pd6-hQnxOLOApEbx",
+          "driveCopies": 1,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         },
         {
           "name": "HEY-AFU-DEVELOPMENT-2.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/1GQidMqums1yiLqhAKUS8e7FiM-32zMWc",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1WEHa5VyVqeaJ9mkvAXas9biibbAQmgnM",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1WEHa5VyVqeaJ9mkvAXas9biibbAQmgnM",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         }
       ]
     },
@@ -283,17 +407,25 @@
       "notebooks": [
         {
           "name": "HEY-AFU-INTEGRATION-1.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/1DMNzxHH5RQ0cN_4En_dTCmRUWcJpRqKZ",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1Njd2k-88YBYt7LiDScHdg11hYjTvc6Km",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1Njd2k-88YBYt7LiDScHdg11hYjTvc6Km",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         },
         {
           "name": "HEY-AFU-INTEGRATION-2.ipynb",
-          "status": "drive_file_uploaded_runtime_untested",
-          "colabUrl": "https://colab.research.google.com/drive/1D7mtrcCmmPM5PrElz7jBbC6u4mREOHt7",
+          "status": "drive_file_present_runtime_pending",
+          "colabUrl": "https://colab.research.google.com/drive/1nTc_KQw65b18FNvvcQ08fk9SunjZWbNE",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested"
+          "installationStatus": "not_tested",
+          "driveFileId": "1nTc_KQw65b18FNvvcQ08fk9SunjZWbNE",
+          "driveCopies": 2,
+          "runtimeTestPassed": false,
+          "softwareInstalled": false
         }
       ]
     }
@@ -312,5 +444,21 @@
     "financialResearch": "offline educational only"
   },
   "driveFolderUrl": "https://drive.google.com/drive/folders/1tw3AQ9Z2CXq4wQViYtpfee3vTRTF_6V6",
-  "runtimeAssignment": "pending eligibility, hardware, and quota verification; Drive staging is not Kaggle creation"
+  "runtimeAssignment": "pending eligibility, hardware, and quota verification; Drive staging is not Kaggle creation",
+  "verifiedDate": "2026-12-01",
+  "preservedDriveNotebooks": [
+    {
+      "name": "HEY-AFU-CPU.ipynb",
+      "driveFileId": "1NnBwzwFCWgBW4XhEKr8mCMals4K93jBq"
+    },
+    {
+      "name": "HEY-AFU-GPU.ipynb",
+      "driveFileId": "1hZyuBBmlBtTheB-wraKJPB1U3eOC5eHt"
+    },
+    {
+      "name": "HEY-AFU-TPU.ipynb",
+      "driveFileId": "1h3_fhSBGTzPLPgc4cJv0Y-tm_AMUa1KH"
+    }
+  ],
+  "notes": "All 36 planned names confirmed in Drive. 30 additional names have two copies; keep all copies pending reconciliation. The archive notebooks contain hardware preflight only. No Kaggle notebook or cloud execution verified this turn."
 }
