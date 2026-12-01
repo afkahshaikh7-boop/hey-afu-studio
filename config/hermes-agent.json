@@ -19,7 +19,7 @@
     "liveTrading": false,
     "requireApprovalForConsequentialActions": true
   },
-  "notes": "Hermes dependencies installed and CLI launched in temporary Colab CPU runtime. No model provider, inference or secure worker transport tested. See HERMES_HANDOFF.md and PROGRESS.md.",
+  "notes": "Hermes and Ollama installed in temporary Colab CPU runtime; direct Qwen inference tested, Hermes one-shot timed out at 300 seconds. No secure worker transport or live agent connection. See HERMES_HANDOFF.md and PROGRESS.md.",
   "installEvidence": {
     "notebook": "HEY-AFU-AGENT-1.ipynb",
     "driveFileId": "1u0F6UjPp1h91FZtDcn2PCQk2pKs4tq3a",
@@ -27,6 +27,10 @@
     "python": "3.14",
     "doctorExitCode": 1,
     "verifiedAt": "2026-12-02",
-    "workerConnected": false
+    "workerConnected": false,
+    "ollamaVersion": "0.40.19",
+    "localModel": "qwen3.5:2b",
+    "directModelInference": "tested_hallucinated_project_context",
+    "hermesInference": "timeout_300_seconds"
   }
 }
