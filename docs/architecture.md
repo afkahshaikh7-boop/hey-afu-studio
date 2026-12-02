@@ -14,3 +14,6 @@ Cloudflare static frontend; Supabase Auth and owner-scoped RLS; job queue; priva
 
 ## Current limitations
 No verified AI provider or compute worker. No generated media. Existing source has not been recovered.
+
+## Compute platform decision — 2026-12-02
+The owner selected Google Colab as the only active notebook platform. Route future CPU, GPU and compatible TPU tests to existing Colab notebooks, respecting quotas and eligibility. Kaggle execution is retired; preserve historical Kaggle evidence in `PROGRESS.md` without using it as Colab test evidence. No worker is enabled by this decision.
