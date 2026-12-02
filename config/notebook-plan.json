@@ -272,16 +272,16 @@
       "notebooks": [
         {
           "name": "HEY-AFU-AGENT-1.ipynb",
-          "status": "drive_file_present_current_runtime_unverified",
+          "status": "drive_file_present_ephemeral_t4_inference_tested",
           "colabUrl": "https://colab.research.google.com/drive/1u0F6UjPp1h91FZtDcn2PCQk2pKs4tq3a",
           "kaggleStatus": "not_created",
-          "installationStatus": "historical_installation_partial_inference",
+          "installationStatus": "hermes_local_one_shot_passed_ephemeral",
           "driveFileId": "1u0F6UjPp1h91FZtDcn2PCQk2pKs4tq3a",
           "driveCopies": 2,
-          "runtimeTestPassed": false,
+          "runtimeTestPassed": true,
           "softwareInstalled": true,
           "installationScope": "historical_ephemeral_runtime_only",
-          "evidence": "Hermes CLI installed; Ollama/Qwen direct inference passed; Hermes inference timed out.",
+          "evidence": "2026-12-02 free T4: Hermes one-shot exit 0 in 204.4 s; Ollama Qwen3.5 2B 100% GPU, 65,536 context. No handover reading or Supabase worker.",
           "evidenceSource": "PROGRESS.md"
         },
         {
