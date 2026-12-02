@@ -9,7 +9,7 @@ Updated 2026-12-02 (Asia/Muscat). Read this file and the current `PROGRESS.md` b
 - Supabase project `ocecwedcflmoifikgjdi`, Mumbai. Existing `assistant-orchestrator` Edge Function version 4 verifies user JWT and supports `status`, `plan`, `queue`, `cancel`, `retry`, `signed_download`. Its provider status currently reports no connected worker. Its `plan` action returns routing labels, not an LLM response. Check table policies, authenticated ownership and logs before adding worker claims.
 - Current dashboard offers Chat and Dashboard views. Chat uses Supabase password sign-in and requests `action: plan` when authenticated. It honestly labels Hermes offline. The published site must not be described as an AI chat service.
 - Existing Drive notebooks: three CPU/GPU/TPU notebooks plus department notebooks tracked in `config/notebook-plan.json`. Agent notebooks: [AGENT-1](https://colab.research.google.com/drive/1u0F6UjPp1h91FZtDcn2PCQk2pKs4tq3a), [AGENT-2](https://colab.research.google.com/drive/10zn1BgiuUIRp0DC24sWxcjhElrKxIDIJ), [AGENT-3](https://colab.research.google.com/drive/1nRaRP07cK9Z8FZp7aZSQgI1GTcRNJn8e). Preserve their IDs. AGENT-2/3 have hardware preflight cells only.
-- User budget: ₹0 additional spend; use authorized free resources, no paid API or AutoPay. Colab and Kaggle runtimes are temporary; no guaranteed 24/7 hosting. User commonly works from an Android phone.
+- User budget: ₹0 additional spend; use authorized free resources, no paid API or AutoPay. Colab runtimes are temporary; no guaranteed 24/7 hosting. Owner selected Colab only on 2026-12-02; do not plan or run Kaggle work. User commonly works from an Android phone.
 
 ## Actual Hermes evidence
 
