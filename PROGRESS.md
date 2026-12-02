@@ -250,3 +250,10 @@ GPU and CPU notebook save states confirmed “All changes saved.” These are pr
 ## n8n local workflow execution — 2026-12-02
 - Reused isolated n8n 2.49.9 temporary installation. Imported `workflows/n8n-local-smoke.json` with `n8n import:workflow --input`, one workflow imported. Ran `n8n execute --id=hey-afu-smoke --rawOutput`: status `success`, Manual Trigger and Local evidence node both `executionStatus: success`, output `{"component":"n8n-local","connection":"offline-smoke-only"}`. Saved importable JSON in repository. No external calls, credentials, Supabase write or Hermes action. CLI warned optional Python task runner environment missing; workflow did not use it.
 - This tests local n8n workflow execution only. It does not connect Hermes, Supabase or the dashboard and does not establish persistent hosting. Integration flags remain disabled.
+
+
+## Kaggle Voice GPU allocation check — 2026-12-02
+- Opened the existing `HEY-AFU-VOICE-KAGGLE-GPU` notebook at https://www.kaggle.com/code/afkahshaikh/hey-afu-voice-kaggle-gpu/edit under the signed-in requested account. Preserved its existing draft and code cells; did not create a duplicate.
+- Session options showed GPU T4 x2 selected, Internet on, No persistence, pinned original environment (2026-11-18), and quota display `01:20 / 30 hrs`. This display is not measured hardware or a guarantee of allocation.
+- Requested execution of its existing phase-1 cell (`pip install piper-tts openai-whisper demucs` followed by imports and FFmpeg check). Kaggle responded `Waiting for the next available notebook. Your position in the queue is 935.` No Python cell output, installation, inference, generated audio, or measured runtime exists from this attempt. Notebook status remains pending; keep the queued draft session available.
+- Existing Kaggle notebooks also visible for Development Studio, Educational Research, Deep Research Studio and AI Agent Studio. Inventory is partial; account email was identified by the notebook editor session as the requested account. Continue tests when a runtime is allocated, checking existing drafts before creating additional notebooks. No paid resources or quota bypass.
