@@ -1,0 +1,23 @@
+{
+  "id": "n8n-community",
+  "version": "2.49.9",
+  "enabled": false,
+  "status": "isolated_localhost_health_tested_ephemeral",
+  "evidence": {
+    "node": "24.22.3",
+    "httpHealth": "GET 127.0.0.1:5678/healthz HTTP 200",
+    "date": "2026-12-02",
+    "persistentHost": false,
+    "workflowConnected": false,
+    "processStopped": true
+  },
+  "policy": {
+    "budgetINR": 0,
+    "publicWebhooks": false,
+    "credentialsInRepository": false,
+    "requireAuthenticatedWorker": true,
+    "requireTLSForRemote": true,
+    "requirePersistentHosting": true
+  },
+  "notes": "npm package reported deprecation since v3 and peer warnings; use current official Docker image for an eligible persistent deployment. No production connection."
+}
