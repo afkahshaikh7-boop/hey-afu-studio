@@ -37,13 +37,16 @@
         },
         {
           "name": "HEY-AFU-VOICE-3.ipynb",
-          "status": "drive_file_present_runtime_pending",
+          "status": "drive_file_present_install_phase_partial_ephemeral",
           "colabUrl": "https://colab.research.google.com/drive/1a8FQwJ90oqWBozUkqJKpk_33Fw0jwa6m",
-          "installationStatus": "not_tested",
+          "installationStatus": "five_additional_packages_pip_exit_zero_execution_pending",
           "driveFileId": "1a8FQwJ90oqWBozUkqJKpk_33Fw0jwa6m",
           "driveCopies": 2,
           "runtimeTestPassed": false,
-          "softwareInstalled": false
+          "softwareInstalled": true,
+          "installationScope": "2026-12-02 ephemeral Colab CPU runtime; reinstall after recycle",
+          "evidence": "faster-whisper 1.2.1, Vosk 0.3.45, Silero VAD 6.3, Librosa 0.11.0, Pedalboard 0.9.26 pip exit 0; no inference or processing tests yet. Historical Whisper and Demucs tests separate.",
+          "evidenceSource": "PROGRESS.md"
         }
       ]
     },
