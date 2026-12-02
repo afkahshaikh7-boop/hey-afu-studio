@@ -3,7 +3,7 @@
   "url": "https://github.com/NousResearch/hermes-agent",
   "category": "orchestration",
   "enabled": false,
-  "status": "installed_ephemeral_inference_unverified",
+  "status": "local_inference_tested_ephemeral_worker_disconnected",
   "intendedCapabilities": [
     "creative workflow planning",
     "development assistance",
@@ -19,11 +19,11 @@
     "liveTrading": false,
     "requireApprovalForConsequentialActions": true
   },
-  "notes": "Hermes and Ollama installed in temporary Colab CPU runtime; direct Qwen inference tested, Hermes one-shot timed out at 300 seconds. No secure worker transport or live agent connection. See HERMES_HANDOFF.md and PROGRESS.md.",
+  "notes": "Hermes one-shot with local Qwen3.5 2B passed on temporary free T4 in 204.4 seconds. No handover reading or secure worker transport; dashboard remains offline.",
   "installEvidence": {
     "notebook": "HEY-AFU-AGENT-1.ipynb",
     "driveFileId": "1u0F6UjPp1h91FZtDcn2PCQk2pKs4tq3a",
-    "sourceCommit": "281f70201eb1b51ef68d8024c6d901a30dd34867",
+    "sourceCommit": "d29f66638e99036b51c6f0fd566b9e443ce0201f",
     "python": "3.14",
     "doctorExitCode": 1,
     "verifiedAt": "2026-12-02",
@@ -31,6 +31,8 @@
     "ollamaVersion": "0.40.19",
     "localModel": "qwen3.5:2b",
     "directModelInference": "tested_hallucinated_project_context",
-    "hermesInference": "timeout_300_seconds"
+    "hermesInference": "one_shot_passed_t4_204_4_seconds",
+    "gpu": "Tesla T4 15360 MiB",
+    "contextLength": 65536
   }
 }
