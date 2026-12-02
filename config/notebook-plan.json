@@ -1,5 +1,5 @@
 {
-  "status": "drive_notebook_files_present_runtime_pending",
+  "status": "drive_notebooks_present_partial_historical_execution",
   "preserve": [
     "HEY-AFU-CPU.ipynb",
     "HEY-AFU-GPU.ipynb",
@@ -11,25 +11,31 @@
       "notebooks": [
         {
           "name": "HEY-AFU-VOICE-1.ipynb",
-          "status": "drive_file_present_runtime_pending",
+          "status": "drive_file_present_current_runtime_unverified",
           "colabUrl": "https://colab.research.google.com/drive/1k1I7gTQtxbUyLOnPjW5FNBlp4NYQ0DCZ",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested",
+          "installationStatus": "historical_synthesis_passed",
           "driveFileId": "1k1I7gTQtxbUyLOnPjW5FNBlp4NYQ0DCZ",
           "driveCopies": 2,
-          "runtimeTestPassed": false,
-          "softwareInstalled": false
+          "runtimeTestPassed": true,
+          "softwareInstalled": true,
+          "installationScope": "historical_ephemeral_runtime_only",
+          "evidence": "Piper 1.8.0 and eSpeak NG 1.51 synthesis; standalone cloud WAV persistence unverified.",
+          "evidenceSource": "PROGRESS.md"
         },
         {
           "name": "HEY-AFU-VOICE-2.ipynb",
-          "status": "drive_file_present_runtime_pending",
+          "status": "drive_file_present_current_runtime_unverified",
           "colabUrl": "https://colab.research.google.com/drive/1kvzT0RGrQW76u80lcGYuQxzqcuWKwH64",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested",
+          "installationStatus": "historical_synthesis_passed",
           "driveFileId": "1kvzT0RGrQW76u80lcGYuQxzqcuWKwH64",
           "driveCopies": 2,
-          "runtimeTestPassed": false,
-          "softwareInstalled": false
+          "runtimeTestPassed": true,
+          "softwareInstalled": true,
+          "installationScope": "historical_ephemeral_runtime_only",
+          "evidence": "Kokoro 0.9.4: four Hindi voices passed; standalone WAV persistence unverified.",
+          "evidenceSource": "PROGRESS.md"
         },
         {
           "name": "HEY-AFU-VOICE-3.ipynb",
@@ -266,14 +272,17 @@
       "notebooks": [
         {
           "name": "HEY-AFU-AGENT-1.ipynb",
-          "status": "drive_file_present_runtime_pending",
+          "status": "drive_file_present_current_runtime_unverified",
           "colabUrl": "https://colab.research.google.com/drive/1u0F6UjPp1h91FZtDcn2PCQk2pKs4tq3a",
           "kaggleStatus": "not_created",
-          "installationStatus": "not_tested",
+          "installationStatus": "historical_installation_partial_inference",
           "driveFileId": "1u0F6UjPp1h91FZtDcn2PCQk2pKs4tq3a",
           "driveCopies": 2,
           "runtimeTestPassed": false,
-          "softwareInstalled": false
+          "softwareInstalled": true,
+          "installationScope": "historical_ephemeral_runtime_only",
+          "evidence": "Hermes CLI installed; Ollama/Qwen direct inference passed; Hermes inference timed out.",
+          "evidenceSource": "PROGRESS.md"
         },
         {
           "name": "HEY-AFU-AGENT-2.ipynb",
@@ -460,5 +469,5 @@
       "driveFileId": "1h3_fhSBGTzPLPgc4cJv0Y-tm_AMUa1KH"
     }
   ],
-  "notes": "All 36 planned names confirmed in Drive. 30 additional names have two copies; keep all copies pending reconciliation. The archive notebooks contain hardware preflight only. No Kaggle notebook or cloud execution verified this turn."
+  "notes": "All 36 planned names confirmed in Drive. 30 additional names have two copies; keep all copies pending reconciliation. The archive notebooks contain hardware preflight only. No Kaggle notebook or cloud execution verified this turn. Historical execution evidence for VOICE-1, VOICE-2 and AGENT-1 reconciled on 2026-12-02; current runtime availability and department completion remain unverified."
 }
