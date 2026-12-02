@@ -18,9 +18,9 @@
       "id": "ollama-local",
       "purpose": "Local text inference",
       "keyRequired": false,
-      "status": "direct_inference_tested_ephemeral",
+      "status": "hermes_one_shot_tested_ephemeral_t4",
       "enabled": false,
-      "notes": "Ollama 0.40.19 and qwen3.5:2b direct chat tested on temporary Colab CPU 2026-12-02; Hermes one-shot timed out after 300 seconds. No API key needed locally, no worker connection."
+      "notes": "Hermes one-shot succeeded on temporary T4 in 204.4 seconds; local model only, worker/dashboard disconnected."
     },
     {
       "id": "llama-cpp-local",
