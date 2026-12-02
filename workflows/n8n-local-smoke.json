@@ -1,0 +1,61 @@
+{
+  "id": "hey-afu-smoke",
+  "name": "HEY AFU local integration smoke",
+  "active": false,
+  "settings": {},
+  "nodes": [
+    {
+      "id": "a64ad8d9-f799-48ab-bf30-143ec2ea7018",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        240,
+        300
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "47530b2a-aa46-466c-899a-405e01ab73f3",
+      "name": "Local evidence",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        480,
+        300
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "dda01e8a-30d3-4264-bd70-039034e18180",
+              "name": "component",
+              "value": "n8n-local",
+              "type": "string"
+            },
+            {
+              "id": "7e0b7101-552a-4f5b-9232-e46edcd789a8",
+              "name": "connection",
+              "value": "offline-smoke-only",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Local evidence",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}
