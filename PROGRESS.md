@@ -245,3 +245,8 @@ GPU and CPU notebook save states confirmed “All changes saved.” These are pr
 - Exact list of the requested remaining 26 Voice Studio programs is not present in the inspected canonical files; requested user identification while continuing independent work. No new 26-tool run or dashboard tool activation occurred. Budget ₹0.
 
 - Follow-up Colab allocation result: `Failed to assign a backend — No backend with GPU available.` Cancelled the offer to switch to CPU; no runtime was allocated and no new Hermes run occurred. The notebook remains saved in Drive.
+
+
+## n8n local workflow execution — 2026-12-02
+- Reused isolated n8n 2.49.9 temporary installation. Imported `workflows/n8n-local-smoke.json` with `n8n import:workflow --input`, one workflow imported. Ran `n8n execute --id=hey-afu-smoke --rawOutput`: status `success`, Manual Trigger and Local evidence node both `executionStatus: success`, output `{"component":"n8n-local","connection":"offline-smoke-only"}`. Saved importable JSON in repository. No external calls, credentials, Supabase write or Hermes action. CLI warned optional Python task runner environment missing; workflow did not use it.
+- This tests local n8n workflow execution only. It does not connect Hermes, Supabase or the dashboard and does not establish persistent hosting. Integration flags remain disabled.
