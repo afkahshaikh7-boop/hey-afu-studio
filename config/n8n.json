@@ -2,14 +2,18 @@
   "id": "n8n-community",
   "version": "2.49.9",
   "enabled": false,
-  "status": "isolated_localhost_health_tested_ephemeral",
+  "status": "isolated_localhost_workflow_tested_ephemeral",
   "evidence": {
     "node": "24.22.3",
     "httpHealth": "GET 127.0.0.1:5678/healthz HTTP 200",
     "date": "2026-12-02",
     "persistentHost": false,
     "workflowConnected": false,
-    "processStopped": true
+    "processStopped": true,
+    "workflow": "workflows/n8n-local-smoke.json",
+    "workflowImport": "1 imported",
+    "workflowExecution": "success, Manual Trigger and Local evidence nodes; output connection=offline-smoke-only",
+    "pythonTaskRunner": "optional internal runner missing; no Python node used"
   },
   "policy": {
     "budgetINR": 0,
