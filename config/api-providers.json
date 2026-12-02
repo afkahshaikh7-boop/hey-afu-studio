@@ -18,8 +18,9 @@
       "id": "ollama-local",
       "purpose": "Local text inference",
       "keyRequired": false,
-      "status": "runtime_pending",
-      "enabled": false
+      "status": "direct_inference_tested_ephemeral",
+      "enabled": false,
+      "notes": "Ollama 0.40.19 and qwen3.5:2b direct chat tested on temporary Colab CPU 2026-12-02; Hermes one-shot timed out after 300 seconds. No API key needed locally, no worker connection."
     },
     {
       "id": "llama-cpp-local",
