@@ -52,10 +52,13 @@
         "Coqui XTTS",
         "OpenVoice"
       ],
-      "recordedStatus": "historical_synthesis_passed",
-      "recordedEvidence": "Piper 1.8.0 and eSpeak NG 1.51 synthesis; standalone cloud WAV persistence unverified.",
-      "pinnedPythonPackages": [],
-      "nextAction": "review exact upstream release, dependencies, model license, compute and install commands before execution"
+      "recordedStatus": "historical_piper_synthesis_passed_coqui_library_install_passed_execution_pending",
+      "recordedEvidence": "Historical Piper 1.8.0/eSpeak NG 1.51 synthesis; on 2026-12-03, isolated Coqui TTS 0.28.0 with torch 2.14.1+cpu/torchaudio 2.11.0+cpu and docopt 0.6.2 passed install/dependency checks. Saved notebook output. No XTTS weights, functional tests, or OpenVoice setup.",
+      "pinnedPythonPackages": [
+        "coqui-tts==0.28.0",
+        "docopt==0.6.2"
+      ],
+      "nextAction": "preserve notebook CPU wheel setup and explicit docopt source dependency; verify model rights before using XTTS weights; review a separate older-Python OpenVoice environment"
     },
     {
       "name": "HEY-AFU-VOICE-2.ipynb",
