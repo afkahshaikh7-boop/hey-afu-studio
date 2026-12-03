@@ -334,10 +334,14 @@
         "Smolagents",
         "LiteLLM"
       ],
-      "recordedStatus": "not_tested",
-      "recordedEvidence": null,
-      "pinnedPythonPackages": [],
-      "nextAction": "review exact upstream release, dependencies, model license, compute and install commands before execution"
+      "recordedStatus": "pinned_installation_passed_ephemeral_execution_pending",
+      "recordedEvidence": "Google Colab 2026-12-03: all three exact pins installed in separate uv environments with dependency checks passing. Saved notebook output; runtime installation and detailed logs are ephemeral. No functional test or worker connection.",
+      "pinnedPythonPackages": [
+        "langgraph==1.2.25",
+        "smolagents==1.26.0",
+        "litellm==1.112.1"
+      ],
+      "nextAction": "preserve saved evidence; recreate from pinned install cell after runtime recycling; defer functional tests until the installation phase closes"
     },
     {
       "name": "HEY-AFU-AGENT-3.ipynb",
