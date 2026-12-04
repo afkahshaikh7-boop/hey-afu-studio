@@ -103,10 +103,10 @@
       "candidates": [
         "ACE-Step"
       ],
-      "recordedStatus": "not_tested",
-      "recordedEvidence": null,
+      "recordedStatus": "pinned_installation_passed_ephemeral_execution_pending",
+      "recordedEvidence": "2026-12-04 Colab T4 15360 MiB: ACE-Step v0.1.8 source commit dce621408bee8c31b4fcf4811682eb9359e1bc94, locked install exit 0 (105.3 s), dependency check exit 0. Installed ace-step 1.5.0, torch 2.10.0+cu128, torchaudio 2.10.0+cu128 in /content; no model weights or functional tests. Saved notebook output; environment ephemeral.",
       "pinnedPythonPackages": [],
-      "nextAction": "review exact upstream release, dependencies, model license, compute and install commands before execution"
+      "nextAction": "Recreate locked environment after runtime recycling; save reviewed logs persistently; defer inference and dashboard integration until install phase complete"
     },
     {
       "name": "HEY-AFU-MUSIC-2.ipynb",
