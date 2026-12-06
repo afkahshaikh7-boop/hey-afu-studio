@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-07",
   "scope": "Installation preparation only; never implies active runtimes or deployment",
   "policy": {
     "platform": "Google Colab",
@@ -367,10 +367,10 @@
       "candidates": [
         "GPT Researcher"
       ],
-      "recordedStatus": "not_tested",
-      "recordedEvidence": null,
+      "recordedStatus": "historical_install_exit_zero_metadata_pending",
+      "recordedEvidence": "2026-12-06: uv isolated GPT Researcher install exit 0; initial venv ensurepip failed. Exact version and dependency integrity not checked; ephemeral runtime.",
       "pinnedPythonPackages": [],
-      "nextAction": "review exact upstream release, dependencies, model license, compute and install commands before execution"
+      "nextAction": "Recover installed version from saved evidence if available; otherwise review exact release and recreate isolated environment; record dependency check."
     },
     {
       "name": "HEY-AFU-DEEP-RESEARCH-2.ipynb",
@@ -405,14 +405,14 @@
         "pandas",
         "Matplotlib"
       ],
-      "recordedStatus": "not_tested",
-      "recordedEvidence": null,
+      "recordedStatus": "historical_pinned_install_exit_zero_dependency_check_unverified",
+      "recordedEvidence": "2026-12-03: isolated uv environment; numpy 2.3.5, pandas 2.2.3, matplotlib 3.10.8 each exit 0 and distribution metadata matched. Dependency check not documented; ephemeral.",
       "pinnedPythonPackages": [
         "numpy==2.3.5",
         "pandas==2.2.3",
         "matplotlib==3.10.8"
       ],
-      "nextAction": "review pinned batch against runtime; run evidence installer"
+      "nextAction": "Recreate exact pins after runtime allocation; record dependency check; offline only."
     },
     {
       "name": "HEY-AFU-MARKET-EDUCATION-2.ipynb",
@@ -422,12 +422,12 @@
         "SciPy",
         "synthetic dataset analysis"
       ],
-      "recordedStatus": "not_tested",
-      "recordedEvidence": null,
+      "recordedStatus": "historical_pinned_install_exit_zero_dependency_check_unverified",
+      "recordedEvidence": "2026-12-03: isolated uv environment; scipy 1.17.0 exit 0 and distribution metadata matched. Dependency check not documented; ephemeral.",
       "pinnedPythonPackages": [
         "scipy==1.17.0"
       ],
-      "nextAction": "review pinned batch against runtime; run evidence installer"
+      "nextAction": "Recreate exact pin after runtime allocation; record dependency check; offline only."
     },
     {
       "name": "HEY-AFU-MARKET-EDUCATION-3.ipynb",
