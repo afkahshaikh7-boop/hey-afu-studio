@@ -10,7 +10,6 @@ import subprocess
 import sys
 import tempfile
 import time
-import venv
 
 PIN = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.-]*==[A-Za-z0-9][A-Za-z0-9_.+!-]*\Z")
 ROOT = Path(__file__).resolve().parents[1]
@@ -55,8 +54,11 @@ def main():
         "steps": [], "executionTestPassed": False, "workerConnected": False}
     write_json(folder / "evidence.json", evidence)
     # Avoid alternate package indexes and inherited PIP settings.
-    env = {k: v for k, v in os.environ.items() if not k.startswith("PIP_")}
+    env = {k: v for k, v in os.environ.items() if not k.startswith(("PIP_", "UV_"))}
     env["PIP_CONFIG_FILE"] = os.devnull
+    env["UV_NO_CONFIG"] = "1"
+    evidence["storage"] = "ephemeral"
+    evidence["installerPin"] = "uv==0.9.17"
     def step(label, command, timeout=1800):
         started = time.monotonic()
         with (folder / (label + ".log")).open("w", encoding="utf-8") as output:
@@ -71,13 +73,23 @@ def main():
         write_json(folder / "evidence.json", evidence)
         return code == 0
     try:
-        venv.EnvBuilder(with_pip=True, clear=False).create(folder / "venv")
+        bootstrap = folder / "bootstrap"
+        if not step("bootstrap-uv", [sys.executable, "-m", "pip", "--isolated",
+                "install", "--index-url", "https://pypi.org/simple", "--only-binary=:all:",
+                "--target", str(bootstrap), "uv==0.9.17"]):
+            raise RuntimeError("uv bootstrap failed")
+        env["PYTHONPATH"] = str(bootstrap)
+        uv = [sys.executable, "-m", "uv", "--no-config"]
+        if not step("create-venv", uv + ["venv", "--python", sys.executable,
+                str(folder / "venv")]):
+            raise RuntimeError("uv environment creation failed")
         python = str(folder / "venv/bin/python")
-        pip = [python, "-m", "pip", "--disable-pip-version-check", "--no-input"]
-        installed = step("install", pip + ["install", "--index-url", "https://pypi.org/simple",
-            "--report", str(folder / "pip-report.json"), *packages])
-        frozen = step("versions", pip + ["list", "--format=json"], timeout=120)
-        consistent = step("dependency-check", pip + ["check"], timeout=120)
+        pip = uv + ["pip"]
+        installed = step("install", pip + ["install", "--python", python,
+            "--index-url", "https://pypi.org/simple", "--only-binary", ":all:", *packages])
+        frozen = step("versions", pip + ["list", "--python", python, "--format", "json"], timeout=120)
+        consistent = step("dependency-check", pip + ["check", "--python", python], timeout=120)
+        step("freeze", pip + ["freeze", "--python", python], timeout=120)
         if frozen:
             versions = json.loads((folder / "versions.log").read_text(encoding="utf-8"))
             evidence["installedVersions"] = versions
