@@ -474,10 +474,12 @@
       "candidates": [
         "Supabase authenticated worker transport"
       ],
-      "recordedStatus": "not_tested",
-      "recordedEvidence": null,
-      "pinnedPythonPackages": [],
-      "nextAction": "review exact upstream release, dependencies, model license, compute and install commands before execution"
+      "recordedStatus": "supabase_client_pinned_install_passed_ephemeral",
+      "recordedEvidence": "2026-12-07 Colab free CPU Python 3.13.18: uv==0.9.17 install exit 0; isolated uv venv exit 0; supabase==2.24.0 install exit 0 (31 packages, 1.9 s); uv pip check exit 0 (31 compatible). First ensurepip venv attempt failed exit 1 (missing ensurepip). Commands and output saved in canonical Drive notebook; detailed logs under /content/hey-afu-install-evidence/integration-1 are ephemeral. No Supabase connection or functional test.",
+      "pinnedPythonPackages": [
+        "supabase==2.24.0"
+      ],
+      "nextAction": "Preserve detailed ephemeral logs to authorized persistent storage before recycling runtime; continue remaining installation-only batches; no dashboard connection."
     },
     {
       "name": "HEY-AFU-INTEGRATION-2.ipynb",
