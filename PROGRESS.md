@@ -343,3 +343,9 @@ GPU and CPU notebook save states confirmed “All changes saved.” These are pr
 
 ## Installer repair — 2026-12-07
 - Updated `scripts/colab-install-evidence.py` in commit `3d72f7c6beca6bb95aaad7612c82bc2ab41a4976` to replace the failing ensurepip-based environment creation with a separately bootstrapped `uv==0.9.17`, using the version historically successful in Integration-1. Uses wheel-only PyPI installs, isolated environment, version inventory, dependency check and freeze log; explicitly records ephemeral storage. The previous pip JSON report is replaced by logs and freeze inventory; transitive hashes are not locked. Source-only dependencies and incompatible wheels require separate review. This is a staged installer repair, not a verified Colab execution or new package installation. No notebook or output modified. Authorized runtime execution remains unavailable in this session; no tests, integration or spending.
+
+## Maru software installation checkpoint — 2026-12-09
+
+- Scanned 64 unique linked repositories (all 27 requested and 37 additional). See [package-by-package status](docs/maru-install-inventory.csv), [install evidence and platform limits](docs/maru-install-evidence.md), and [Colab install-only runner](scripts/colab-maru-install-only.py).
+- At this verified checkpoint: 12 newly installed Colab packages (temporary, recipe and visible logs saved in AGENT-2); 3 historical installs not repeated; 10 incompatible with both targets; remaining candidates not completed. Paperclip’s Node 22 attempt failed and a pinned Node 24 retry was started with OpenClaw. No unsupported result claimed.
+- Hugging Face login rejected; zero Space deployments. No tests, inference, rendering, dashboard integration, changes to existing accounts or Spaces, or added spending.
