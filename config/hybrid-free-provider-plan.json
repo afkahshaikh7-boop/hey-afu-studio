@@ -1,0 +1,423 @@
+{
+  "version": 1,
+  "asOf": "2026-12-09",
+  "status": "prepared_not_deployed",
+  "policy": {
+    "paidRequests": false,
+    "automaticBilling": false,
+    "preserveExistingNotebooks": true,
+    "privateDataOnly": true,
+    "noDuplicateModelWeights": true,
+    "interactiveOnDemandOnly": true,
+    "requireLicenseSecurityAndRuntimeReview": true
+  },
+  "providers": {
+    "colab": {
+      "mode": "free eligible interactive notebooks",
+      "canonicalCount": 36
+    },
+    "huggingface": {
+      "mode": "free eligible hosted Spaces and public upstream model references",
+      "candidateSpace": "OpenKing/wan2-video-generation",
+      "verifiedInThisRun": false,
+      "credentials": "user secret store only",
+      "deploymentEnabled": false
+    }
+  },
+  "notebooks": [
+    {
+      "name": "HEY-AFU-CPU.ipynb",
+      "department": "accelerator",
+      "candidates": [
+        "Existing runtime preflight"
+      ],
+      "colabStatus": "historical_accelerator_test",
+      "huggingFacePlan": "Colab only",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-GPU.ipynb",
+      "department": "accelerator",
+      "candidates": [
+        "Existing runtime preflight"
+      ],
+      "colabStatus": "historical_accelerator_test",
+      "huggingFacePlan": "Colab only",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-TPU.ipynb",
+      "department": "accelerator",
+      "candidates": [
+        "Existing runtime preflight"
+      ],
+      "colabStatus": "historical_accelerator_test",
+      "huggingFacePlan": "Colab only",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-VOICE-1.ipynb",
+      "department": "voice",
+      "candidates": [
+        "Piper",
+        "eSpeak NG",
+        "Coqui XTTS",
+        "OpenVoice"
+      ],
+      "colabStatus": "historical_piper_synthesis_passed_coqui_library_install_passed_execution_pending",
+      "huggingFacePlan": "review CPU Gradio or existing hosted Space",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-VOICE-2.ipynb",
+      "department": "voice",
+      "candidates": [
+        "Kokoro 82M"
+      ],
+      "colabStatus": "historical_synthesis_passed",
+      "huggingFacePlan": "review CPU Gradio or existing hosted Space",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-VOICE-3.ipynb",
+      "department": "voice",
+      "candidates": [
+        "Whisper",
+        "Demucs",
+        "Faster Whisper",
+        "Vosk",
+        "Silero VAD",
+        "Librosa",
+        "Pedalboard"
+      ],
+      "colabStatus": "five_additional_packages_pip_exit_zero_execution_pending",
+      "huggingFacePlan": "review CPU Gradio or existing hosted Space",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-MUSIC-1.ipynb",
+      "department": "music",
+      "candidates": [
+        "ACE-Step"
+      ],
+      "colabStatus": "pinned_installation_passed_ephemeral_execution_pending",
+      "huggingFacePlan": "existing hosted Space; GPU quota and license review",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-MUSIC-2.ipynb",
+      "department": "music",
+      "candidates": [
+        "MusicGen / AudioCraft"
+      ],
+      "colabStatus": "not_tested",
+      "huggingFacePlan": "existing hosted Space; GPU quota and license review",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-MUSIC-3.ipynb",
+      "department": "music",
+      "candidates": [
+        "Stable Audio Tools",
+        "FluidSynth",
+        "Audacity"
+      ],
+      "colabStatus": "not_tested",
+      "huggingFacePlan": "existing hosted Space; GPU quota and license review",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-COMFYUI-1.ipynb",
+      "department": "comfyui",
+      "candidates": [
+        "ComfyUI core",
+        "Stable Diffusion / SDXL"
+      ],
+      "colabStatus": "not_tested",
+      "huggingFacePlan": "existing hosted model demos; full workflow stays Colab",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-COMFYUI-2.ipynb",
+      "department": "comfyui",
+      "candidates": [
+        "ComfyUI compatible workflows and reviewed extensions"
+      ],
+      "colabStatus": "not_tested",
+      "huggingFacePlan": "existing hosted model demos; full workflow stays Colab",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-FREEFIELD-1.ipynb",
+      "department": "freefield",
+      "candidates": [
+        "Freefield depth-map"
+      ],
+      "colabStatus": "not_tested",
+      "huggingFacePlan": "individual adapted demos only",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-FREEFIELD-2.ipynb",
+      "department": "freefield",
+      "candidates": [
+        "Freefield remove-bg"
+      ],
+      "colabStatus": "not_tested",
+      "huggingFacePlan": "individual adapted demos only",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-FREEFIELD-3.ipynb",
+      "department": "freefield",
+      "candidates": [
+        "Freefield upscale"
+      ],
+      "colabStatus": "not_tested",
+      "huggingFacePlan": "individual adapted demos only",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-FREEFIELD-4.ipynb",
+      "department": "freefield",
+      "candidates": [
+        "Freefield video-remove-bg"
+      ],
+      "colabStatus": "not_tested",
+      "huggingFacePlan": "individual adapted demos only",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-VIDEO-1.ipynb",
+      "department": "video",
+      "candidates": [
+        "Wan video models"
+      ],
+      "colabStatus": "not_tested",
+      "huggingFacePlan": "existing hosted Space; short clips",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-VIDEO-2.ipynb",
+      "department": "video",
+      "candidates": [
+        "FreeVideo"
+      ],
+      "colabStatus": "not_tested",
+      "huggingFacePlan": "existing hosted Space; short clips",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-VIDEO-3.ipynb",
+      "department": "video",
+      "candidates": [
+        "FFmpeg video processing and reviewed alternative models"
+      ],
+      "colabStatus": "not_tested",
+      "huggingFacePlan": "existing hosted Space; short clips",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-ANIMATION-1.ipynb",
+      "department": "animation",
+      "candidates": [
+        "Blender",
+        "Natron"
+      ],
+      "colabStatus": "not_tested",
+      "huggingFacePlan": "headless CPU demo only where appropriate",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-ANIMATION-2.ipynb",
+      "department": "animation",
+      "candidates": [
+        "Manim Community",
+        "ManimGX"
+      ],
+      "colabStatus": "not_tested",
+      "huggingFacePlan": "headless CPU demo only where appropriate",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-ANIMATION-3.ipynb",
+      "department": "animation",
+      "candidates": [
+        "Remotion",
+        "Motion Canvas",
+        "dotLottie",
+        "Huashu Art Motion",
+        "Claude Drawing Skill",
+        "Bang Motion",
+        "Claude Remotion Skill"
+      ],
+      "colabStatus": "not_tested",
+      "huggingFacePlan": "headless CPU demo only where appropriate",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-EDITING-1.ipynb",
+      "department": "editing",
+      "candidates": [
+        "AutoClip",
+        "FFmpeg",
+        "OpenCV"
+      ],
+      "colabStatus": "not_tested",
+      "huggingFacePlan": "short CPU processing only",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-EDITING-2.ipynb",
+      "department": "editing",
+      "candidates": [
+        "FFmpeg",
+        "audio mastering and subtitles"
+      ],
+      "colabStatus": "not_tested",
+      "huggingFacePlan": "short CPU processing only",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-AGENT-1.ipynb",
+      "department": "agent",
+      "candidates": [
+        "Hermes Agent",
+        "Ollama",
+        "Qwen"
+      ],
+      "colabStatus": "hermes_local_one_shot_passed_ephemeral",
+      "huggingFacePlan": "bounded Gradio inference demo only",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-AGENT-2.ipynb",
+      "department": "agent",
+      "candidates": [
+        "LangGraph",
+        "Smolagents",
+        "LiteLLM"
+      ],
+      "colabStatus": "pinned_installation_passed_ephemeral_execution_pending",
+      "huggingFacePlan": "bounded Gradio inference demo only",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-AGENT-3.ipynb",
+      "department": "agent",
+      "candidates": [
+        "n8n",
+        "Paperclip",
+        "DeepSeek provider review"
+      ],
+      "colabStatus": "not_tested",
+      "huggingFacePlan": "bounded Gradio inference demo only",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-DEEP-RESEARCH-1.ipynb",
+      "department": "deep-research",
+      "candidates": [
+        "GPT Researcher"
+      ],
+      "colabStatus": "historical_install_exit_zero_metadata_pending",
+      "huggingFacePlan": "bounded demo; provider and secrets review",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-DEEP-RESEARCH-2.ipynb",
+      "department": "deep-research",
+      "candidates": [
+        "Open Deep Research"
+      ],
+      "colabStatus": "not_tested",
+      "huggingFacePlan": "bounded demo; provider and secrets review",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-DEEP-RESEARCH-3.ipynb",
+      "department": "deep-research",
+      "candidates": [
+        "SearXNG"
+      ],
+      "colabStatus": "not_tested",
+      "huggingFacePlan": "bounded demo; provider and secrets review",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-MARKET-EDUCATION-1.ipynb",
+      "department": "market-education",
+      "candidates": [
+        "NumPy",
+        "pandas",
+        "Matplotlib"
+      ],
+      "colabStatus": "historical_pinned_install_exit_zero_dependency_check_unverified",
+      "huggingFacePlan": "offline only; keep Colab",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-MARKET-EDUCATION-2.ipynb",
+      "department": "market-education",
+      "candidates": [
+        "SciPy",
+        "synthetic dataset analysis"
+      ],
+      "colabStatus": "historical_pinned_install_exit_zero_dependency_check_unverified",
+      "huggingFacePlan": "offline only; keep Colab",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-MARKET-EDUCATION-3.ipynb",
+      "department": "market-education",
+      "candidates": [
+        "offline statistics and educational evaluation"
+      ],
+      "colabStatus": "not_tested",
+      "huggingFacePlan": "offline only; keep Colab",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-DEVELOPMENT-1.ipynb",
+      "department": "development",
+      "candidates": [
+        "Node.js",
+        "website tooling"
+      ],
+      "colabStatus": "not_tested",
+      "huggingFacePlan": "demo deployment only",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-DEVELOPMENT-2.ipynb",
+      "department": "development",
+      "candidates": [
+        "Python",
+        "game and application development tooling"
+      ],
+      "colabStatus": "not_tested",
+      "huggingFacePlan": "demo deployment only",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-INTEGRATION-1.ipynb",
+      "department": "integration",
+      "candidates": [
+        "Supabase authenticated worker transport"
+      ],
+      "colabStatus": "supabase_client_pinned_install_passed_ephemeral",
+      "huggingFacePlan": "keep existing dashboard and authenticated worker",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    },
+    {
+      "name": "HEY-AFU-INTEGRATION-2.ipynb",
+      "department": "integration",
+      "candidates": [
+        "Dashboard integration and health verification"
+      ],
+      "colabStatus": "not_tested",
+      "huggingFacePlan": "keep existing dashboard and authenticated worker",
+      "huggingFaceStatus": "not_deployed_or_tested"
+    }
+  ]
+}
