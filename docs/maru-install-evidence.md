@@ -11,7 +11,7 @@ This record covers all 45 resource cards in the [Maru directory](https://maruaio
 - No model checkpoint was installed in this pass. The selected package installs did not require weights; workflow-specific model licenses, storage and CPU/GPU limits must be reviewed separately. No private notebook URLs, credentials, tokens, provider data, or model files are in this public report.
 - Future Hermes integration: pin each adapter/transport, require per-tool permissions, isolate providers and secrets, use zero-cost approved credentials only, preserve private stores, and obtain separate authorization before functional tests or exposure to the dashboard.
 
-## Latest verified checkpoint
+## Initial verified checkpoint
 
 - **64 projects**, **13 new Colab package installs**, **3 historical installs** not repeated (n8n, Ollama, Kokoro), **10 incompatible with both targets**, **1 failed** (Paperclip), **37 pending, staged for review, or source-only**. Paperclip first returned `EBADENGINE` on Node 22; its isolated Node 24.16.0 retry timed out after 160 seconds. OpenClaw’s npm package installed with lifecycle scripts disabled, not a gateway deployment. **0 Hugging Face deployments**, ₹0 additional spending.
 - Measured package files for the completed installs: **3,241,681,652 bytes**; excludes pip/npm caches, temporary archives, and separate Node 24. No functional testing or model inference was performed.
@@ -32,3 +32,10 @@ This record covers all 45 resource cards in the [Maru directory](https://maruaio
 | [agent-browser](https://github.com/vercel-labs/agent-browser) | 0.45.0 | 23531764 | CLI package incl. npm-resolved dependencies; chromium/browser workflows not launched |
 | [mpt](https://github.com/harry0703/MoneyPrinterTurbo) | 1.3.12 | 1375725700 | wheel package and dependencies; no models downloaded, keys configured, or videos generated |
 | [openclaw](https://github.com/openclaw/openclaw) | 2026.12.6 | 606891601 | Package and dependency tree only; isolated Node 24.16.0; no gateway, agents, credentials, or plugin activation |
+
+## Follow-up: 2026-12-09 UTC
+
+- **14 confirmed temporary Colab package installs** (3,253,258,367 package bytes), **3 historical**, **10 incompatible with both targets**, **1 partially installed/unconfirmed** (Paperclip), and **36 pending, staged, or source-only**. The 64-project total is unchanged.
+- Chrome DevTools MCP 1.15.0 installed in AGENT-2: 11,576,715 bytes, Apache-2.0, Node 22.23.5, npm lifecycle scripts disabled, npm metadata check passed, lockfile SHA-512 integrity matched the registry. No browser or MCP server was launched.
+- Paperclip 2026.1207.0 package files were found after the timeout. Existing files were not reinstalled. Manifest version matched and filtered npm metadata returned exit 0; no lockfile is present, so full installation is not confirmed. Its 2,870,746,356 bytes are **not** included in the confirmed package total.
+- **0 new Hugging Face deployments**. The signed-in free account's new-space form still disables Gradio and Docker. No eligible existing private CPU Space was identified; no existing Space was modified. Static is not a substitute for backend compute. ₹0 additional spending. No functional tests, inference or dashboard changes.
