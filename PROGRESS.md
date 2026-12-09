@@ -349,3 +349,7 @@ GPU and CPU notebook save states confirmed “All changes saved.” These are pr
 - Scanned 64 unique linked repositories (all 27 requested and 37 additional). See [package-by-package status](docs/maru-install-inventory.csv), [install evidence and platform limits](docs/maru-install-evidence.md), and [Colab install-only runner](scripts/colab-maru-install-only.py).
 - Verified 13 new temporary CPU Colab package installations (3,241,681,652 package-file bytes). Recipe and visible logs saved in the original AGENT-2 notebook. Three historical installs not repeated, ten incompatible with both targets, one failed (Paperclip), and 37 pending/source-only. OpenClaw package installed on isolated Node 24; runtime not configured. Paperclip failed on Node 22 and timed out after 160 seconds on Node 24.
 - Hugging Face sign-in verified. The signed-in account allows private Static Spaces, not new Docker or Gradio compute Spaces without a paid plan. No Space deployed. No tests, inference, rendering, dashboard integration, account changes by the installer, or added spending.
+
+## Maru installation follow-up (2026-12-09 UTC)
+- AGENT-2 saved in place: Chrome DevTools MCP 1.15.0 verified at package level (11,576,715 bytes); 14 confirmed temporary installs total. Paperclip 2026.1207.0 files present after timeout; no lockfile, so not counted as complete.
+- No Hugging Face deployment, purchase, functional test, inference, or dashboard change. See [installation evidence](docs/maru-install-evidence.md) and [inventory](docs/maru-install-inventory.csv).
